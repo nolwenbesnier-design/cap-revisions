@@ -1,0 +1,342 @@
+# CP
+## Français
+Quelle lettre est une voyelle ? | a | b | t | m
+Combien y a-t-il de lettres dans l'alphabet ? | 26 | 24 | 20 | 30
+Combien de syllabes entend-on dans « chocolat » ? | 3 | 2 | 4 | 1
+Quel mot commence par le son [ch] ? | chat | sac | jupe | carte
+Quel mot rime avec « lapin » ? | sapin | lapine | tapis | ballon
+Quel signe termine une phrase qui pose une question ? | ? | . | ! | ,
+Par quoi commence une phrase ? | Une majuscule | Un point | Une virgule | Un chiffre
+Comment écrit-on le pluriel de « un chat » ? | des chats | des chat | des chatx | un chats
+Quel mot va avec « la » ? | maison | vélo | jardin | chien
+Quel est le contraire de « grand » ? | petit | gros | haut | long
+## Mathématiques
+Combien font 7 + 3 ? | 10 | 9 | 11 | 8
+Combien font 8 + 5 ? | 13 | 12 | 14 | 15
+Combien font 10 − 4 ? | 6 | 5 | 7 | 4
+Quel nombre vient juste après 59 ? | 60 | 58 | 50 | 69
+Comment écrit-on « soixante-douze » ? | 72 | 62 | 612 | 82
+Dans 47, quel est le chiffre des dizaines ? | 4 | 7 | 47 | 11
+Quel est le double de 6 ? | 12 | 8 | 3 | 16
+Combien de côtés a un triangle ? | 3 | 4 | 5 | 2
+Quel nombre est le plus grand ? | 81 | 18 | 79 | 59
+Léa a 12 billes. Elle en perd 5. Combien lui en reste-t-il ? | 7 | 17 | 8 | 6
+## Sciences et technologie
+Avec quoi sent-on les odeurs ? | Le nez | Les yeux | Les oreilles | La peau
+De quoi une plante a-t-elle besoin pour pousser ? | D'eau et de lumière | De sucre et de sel | De bruit | De plastique
+Que devient l'eau quand elle gèle ? | De la glace | De la vapeur | Du sable | De l'huile
+Quel animal pond des œufs ? | La poule | Le chat | La vache | Le chien
+Comment s'appelle le petit de la vache ? | Le veau | Le poulain | L'agneau | Le chiot
+Que faut-il faire avant de manger ? | Se laver les mains | Courir | Se coucher | Mettre un manteau
+Quel objet a besoin d'électricité pour marcher ? | Une lampe de bureau | Une paire de ciseaux | Une cuillère | Un livre
+Quelles dents tombent chez l'enfant ? | Les dents de lait | Les dents de sagesse | Les dents en or | Aucune dent
+## Histoire-géographie
+Combien y a-t-il de jours dans une semaine ? | 7 | 5 | 10 | 12
+Quel jour vient après mardi ? | Mercredi | Lundi | Jeudi | Samedi
+Combien y a-t-il de mois dans une année ? | 12 | 10 | 7 | 24
+Quelle saison vient après l'hiver, en France métropolitaine ? | Le printemps | L'été | L'automne | L'hiver
+Comment appelle-t-on les parents de mes parents ? | Mes grands-parents | Mes cousins | Mes oncles | Mes voisins
+Que montre un plan de la classe ? | La classe vue de dessus | La classe la nuit | Les élèves de face | Le menu de la cantine
+Quel jour vient avant aujourd'hui ? | Hier | Demain | Après-demain | Dimanche
+Où trouve-t-on des champs et des fermes ? | À la campagne | Au milieu de la mer | Dans le métro | Sur la banquise
+## Enseignement moral et civique
+Que dit-on quand on reçoit quelque chose ? | Merci | Encore | Non | Rien
+Que faire pour prendre la parole en classe ? | Lever la main | Crier | Se lever et partir | Couper la parole
+Un camarade tombe dans la cour. Que faire ? | L'aider et prévenir un adulte | Rire de lui | Partir jouer | Ne rien dire
+À quoi servent les règles de l'école ? | À bien vivre ensemble | À gagner des points | À punir tout le monde | À décorer la classe
+Quelles sont les couleurs du drapeau français ? | Bleu, blanc, rouge | Vert, blanc, rouge | Bleu, jaune, rouge | Noir, jaune, rouge
+Quelqu'un se moque souvent d'un élève. À qui en parler ? | À un adulte de confiance | À personne | À un inconnu | À un animal
+## Anglais
+Comment dit-on « bonjour » en anglais ? | hello | goodbye | please | thank you
+Que veut dire « red » ? | rouge | bleu | vert | jaune
+Que veut dire « cat » ? | chat | chien | oiseau | poisson
+Comment dit-on « trois » ? | three | two | tree | four
+Comment dit-on « merci » ? | thank you | sorry | yes | hello
+Que veut dire « blue » ? | bleu | blanc | noir | rose
+Comment dit-on « au revoir » ? | goodbye | good morning | hello | welcome
+## Arts et musique
+Quelles sont les trois couleurs primaires en peinture ? | Bleu, rouge, jaune | Vert, orange, violet | Noir, blanc, gris | Rose, marron, vert
+Que donne le mélange de bleu et de jaune ? | Du vert | Du violet | De l'orange | Du marron
+Avec quoi joue-t-on du tambour ? | Des baguettes | Un archet | La bouche | Un pinceau
+Un son très fort est le contraire d'un son… | faible | long | aigu | rapide
+Que fait un sculpteur ? | Il crée des formes en volume | Il écrit des chansons | Il tourne des films | Il danse
+## EPS
+Pourquoi s'échauffe-t-on avant le sport ? | Pour préparer son corps | Pour avoir froid | Pour dormir | Pour gagner du temps
+Que faut-il boire quand on fait du sport ? | De l'eau | Du soda | Du café | Rien du tout
+Dans une course, quand part-on ? | Au signal | Quand on veut | Après l'arrivée | Avant les autres
+Dans un jeu d'équipe, que fait-on avec ses camarades ? | On coopère | On les pousse | On les ignore | On joue contre eux
+Que fait-on si l'on se blesse ? | On prévient l'adulte | On continue | On se cache | On rentre seul
+# CE1
+## Français
+Quel mot est un verbe ? | manger | table | rapide | la
+Quel mot est un nom ? | école | courir | joli | très
+Comment conjugue-t-on « chanter » avec « nous » au présent ? | nous chantons | nous chantez | nous chantent | nous chante
+Quel est le féminin de « le boulanger » ? | la boulangère | la boulangerie | la boulangeuse | la boulanger
+Complète : « Les enfants … dans la cour. » | jouent | joue | joues | jouons
+Quel est le pluriel de « un gâteau » ? | des gâteaux | des gâteaus | des gâteau | un gâteaux
+Dans « Paul mange une pomme », qui fait l'action ? | Paul | une pomme | mange | personne
+Quelle phrase est négative ? | Je n'aime pas la pluie. | J'aime la pluie. | Aimes-tu la pluie ? | Quelle belle pluie !
+Quel mot veut dire presque la même chose que « content » ? | joyeux | triste | fâché | fatigué
+Devant m, b ou p, comment écrit-on le son [an] ? | am ou em | an | ain | on
+## Mathématiques
+Combien font 25 + 14 ? | 39 | 49 | 29 | 38
+Combien font 50 − 20 ? | 30 | 70 | 20 | 35
+Combien font 5 × 4 ? | 20 | 9 | 25 | 16
+Combien font 2 × 9 ? | 18 | 11 | 16 | 29
+Dans 352, quel est le chiffre des centaines ? | 3 | 5 | 2 | 35
+Quel nombre vient juste avant 400 ? | 399 | 401 | 390 | 300
+Combien de centimètres y a-t-il dans 1 mètre ? | 100 | 10 | 1 000 | 60
+Combien de minutes y a-t-il dans une heure ? | 60 | 100 | 24 | 30
+Quelle figure a 4 côtés égaux et 4 angles droits ? | Le carré | Le triangle | Le cercle | Le rectangle allongé
+Un cahier coûte 3 €. Combien coûtent 5 cahiers ? | 15 € | 8 € | 12 € | 35 €
+## Questionner le monde
+Quels sont les trois états de l'eau ? | Solide, liquide, gazeux | Chaud, froid, tiède | Mer, lac, rivière | Pluie, neige, vent
+À quelle température l'eau gèle-t-elle ? | 0 °C | 10 °C | 37 °C | 100 °C
+Que mange un animal herbivore ? | Des végétaux | De la viande | Des insectes | De tout
+Autour de quoi la Terre tourne-t-elle ? | Le Soleil | La Lune | Mars | Une étoile filante
+Quelle est la capitale de la France ? | Paris | Lyon | Marseille | Bordeaux
+Sur une carte, en quelle couleur la mer est-elle souvent dessinée ? | En bleu | En rouge | En noir | En jaune
+Avec quoi mesure-t-on la température ? | Un thermomètre | Une règle | Une balance | Une horloge
+Que protègent les os du crâne ? | Le cerveau | L'estomac | Le genou | Le cœur
+## Enseignement moral et civique
+Quelle est la devise de la République française ? | Liberté, Égalité, Fraternité | Travail, Famille, Patrie | Unis dans la diversité | Un pour tous, tous pour un
+Comment s'appelle l'hymne national français ? | La Marseillaise | La Parisienne | L'Hymne à la joie | Au clair de la lune
+Qui dirige une commune ? | Le maire | Le directeur d'école | Le roi | Le boulanger
+Quel est le jour de la fête nationale ? | Le 14 juillet | Le 1er mai | Le 25 décembre | Le 11 novembre
+Que faire d'un objet trouvé dans la cour ? | Le remettre à un adulte | Le garder | Le jeter | Le cacher
+Filles et garçons à l'école ont… | les mêmes droits | des droits différents | aucun droit | des classes séparées
+## Anglais
+Comment dit-on « dix » ? | ten | six | twelve | two
+Que veut dire « What's your name? » ? | Comment t'appelles-tu ? | Quel âge as-tu ? | Où habites-tu ? | Comment vas-tu ?
+Que veut dire « Monday » ? | lundi | mardi | dimanche | matin
+Comment dit-on « j'ai sept ans » ? | I am seven | I have seven | I seven | My seven is
+Que veut dire « dog » ? | chien | chat | cochon | cheval
+Que veut dire « mother » ? | mère | sœur | père | frère
+Comment dit-on « jaune » ? | yellow | green | brown | grey
+## Arts et musique
+Que donne le mélange de rouge et de jaune ? | De l'orange | Du vert | Du violet | Du gris
+Que donne le mélange de bleu et de rouge ? | Du violet | Du vert | De l'orange | Du jaune
+Le violon est un instrument… | à cordes | à vent | à percussion | électrique
+La flûte est un instrument… | à vent | à cordes | à percussion | à clavier
+Comment appelle-t-on un tableau qui montre une personne ? | Un portrait | Un paysage | Une nature morte | Une affiche
+## EPS
+Que fait le cœur quand on court ? | Il bat plus vite | Il s'arrête | Il bat moins vite | Il ne change pas
+Que doit-on faire après un gros effort ? | Récupérer et boire | Repartir en sprint | Ne plus respirer | Manger très vite
+Dans un relais, que se passe-t-on ? | Un témoin | Un ballon | Une raquette | Un maillot
+Que veut dire « être fair-play » ? | Respecter les règles et les autres | Toujours gagner | Jouer seul | Tricher sans être vu
+Quel équipement protège la tête à vélo ? | Le casque | Le bonnet | La casquette | L'écharpe
+# CE2
+## Français
+Dans « Le chien noir aboie », quel mot est l'adjectif ? | noir | chien | aboie | le
+Quel est l'imparfait de « je joue » ? | je jouais | je jouerai | j'ai joué | je jouait
+Quel est le futur de « tu manges » ? | tu mangeras | tu mangeais | tu as mangé | tu mangera
+Quel est le présent de « aller » avec « ils » ? | ils vont | ils allent | ils sont | ils va
+Choisis : « Il … parti. » | est | et | ai | es
+Choisis : « Marie … un vélo. » | a | à | as | et
+Quel est le pluriel de « un cheval » ? | des chevaux | des chevals | des cheval | des chevaus
+Quel est le contraire de « possible » ? | impossible | dépossible | inpossible | repossible
+Dans « Demain, nous partirons », à quel temps est le verbe ? | Au futur | Au présent | À l'imparfait | Au passé composé
+Quel mot est de la même famille que « dent » ? | dentiste | dedans | danse | dinde
+## Mathématiques
+Combien font 7 × 8 ? | 56 | 54 | 48 | 63
+Combien font 6 × 9 ? | 54 | 56 | 45 | 69
+Combien font 245 + 137 ? | 382 | 372 | 482 | 381
+Combien font 500 − 125 ? | 375 | 385 | 425 | 475
+Combien font 36 ÷ 4 ? | 9 | 8 | 6 | 32
+Combien de grammes y a-t-il dans 1 kilogramme ? | 1 000 | 100 | 10 | 10 000
+Quelle fraction représente la moitié ? | 1/2 | 1/4 | 1/3 | 2/1
+Quel est le périmètre d'un carré de 5 cm de côté ? | 20 cm | 25 cm | 10 cm | 15 cm
+Dans 6 482, quel est le chiffre des milliers ? | 6 | 4 | 8 | 2
+On partage 24 bonbons entre 6 enfants. Combien chacun en reçoit-il ? | 4 | 6 | 3 | 18
+## Questionner le monde
+Combien de temps met la Terre pour tourner sur elle-même ? | Un jour | Une heure | Un mois | Une année
+Quel gaz de l'air est nécessaire à notre respiration ? | Le dioxygène | L'hélium | Le butane | La vapeur d'essence
+Que mange un animal carnivore ? | D'autres animaux | De l'herbe | Des graines seulement | De la terre
+Dans une chaîne alimentaire, par quoi commence-t-on le plus souvent ? | Un végétal | Un lion | Un rapace | Un humain
+Combien dure un siècle ? | 100 ans | 10 ans | 1 000 ans | 50 ans
+Combien y a-t-il de continents quand on compte l'Antarctique et une seule Amérique ? | 6 | 3 | 9 | 12
+Quel est le plus grand océan ? | Le Pacifique | L'Atlantique | L'Indien | L'Arctique
+Que faut-il pour qu'une ampoule s'allume dans un circuit ? | Un circuit fermé | Un circuit ouvert | De l'eau | Un aimant seul
+## Enseignement moral et civique
+Quel est le prénom du symbole féminin de la République ? | Marianne | Jeanne | Louise | Sophie
+Que veut dire « voter » ? | Donner son choix lors d'une élection | Obéir à un chef | Payer un impôt | Lire une loi
+Qu'est-ce que la solidarité ? | S'entraider | Faire tout seul | Gagner un jeu | Donner des ordres
+Que faut-il protéger sur Internet ? | Son mot de passe | La météo | L'heure | La couleur de l'écran
+Le harcèlement, c'est faire du mal à quelqu'un… | de façon répétée | une seule fois sans le vouloir | en jouant avec lui | en l'aidant
+Quel numéro appelle les pompiers ? | 18 | 12 | 36 | 10
+## Anglais
+Que veut dire « How old are you? » ? | Quel âge as-tu ? | Comment vas-tu ? | Où es-tu ? | Qui es-tu ?
+Comment dit-on « j'aime les pommes » ? | I like apples | I am apples | I like apple the | I have apples
+Que veut dire « December » ? | décembre | dimanche | septembre | danser
+Que veut dire « It's raining » ? | Il pleut | Il neige | Il fait beau | Il y a du vent
+Comment dit-on « vingt » ? | twenty | twelve | two | ten
+Que veut dire « school » ? | école | maison | chaise | piscine
+Comment dit-on « Où est le chat ? » ? | Where is the cat? | Who is the cat? | What is the cat? | When is the cat?
+## Arts et musique
+Que représente une nature morte ? | Des objets ou des fruits | Une bataille | Un visage | La mer
+Combien y a-t-il de noms de notes, de do à si ? | 7 | 5 | 10 | 12
+Que fait un chef d'orchestre ? | Il dirige les musiciens | Il vend les billets | Il fabrique les violons | Il peint le décor
+Quel peintre a peint « La Joconde » ? | Léonard de Vinci | Pablo Picasso | Claude Monet | Vincent van Gogh
+Un son grave est le contraire d'un son… | aigu | fort | court | doux
+## EPS
+Que travaille-t-on dans une course longue ? | L'endurance | La souplesse | L'équilibre | Le tir
+Combien de joueurs y a-t-il dans une équipe de handball sur le terrain ? | 7 | 5 | 11 | 15
+En natation, que souffle-t-on dans l'eau ? | De l'air | De l'eau | Rien, jamais | Des bulles de savon
+Que fait un arbitre ? | Il fait respecter les règles | Il marque des buts | Il choisit le gagnant | Il entraîne l'équipe
+Combien d'activité physique par jour conseille-t-on aux enfants ? | Environ 1 heure | 5 minutes | 10 heures | Aucune
+# CM1
+## Français
+Quel est le sujet dans « Hier, mes amis ont gagné » ? | mes amis | hier | ont gagné | gagné
+Quel est le COD dans « Lina lit un roman » ? | un roman | Lina | lit | il n'y en a pas
+Quel est le passé composé de « elle part » ? | elle est partie | elle a parti | elle partait | elle est parti
+Choisis : « Ils rangent … chambre. » | leur | leurs | leure | l'heure
+Choisis : « … maison est grande. » | Cette | Cet | Ce | Sept
+Quel est l'infinitif de « nous faisons » ? | faire | faisser | fair | faisons
+Que signifie le préfixe « re- » dans « refaire » ? | De nouveau | Pas | Avant | Contre
+Quelle est la nature de « rapidement » ? | Un adverbe | Un nom | Un adjectif | Un verbe
+Quelle phrase est au sens figuré ? | Il a un cœur de pierre. | Il porte une pierre. | Son cœur bat vite. | Il pose la pierre.
+Quel est l'imparfait de « nous finissons » ? | nous finissions | nous finirons | nous finissons | nous avons fini
+## Mathématiques
+Combien font 24 × 10 ? | 240 | 2 400 | 34 | 204
+Combien font 36 × 12 ? | 432 | 422 | 372 | 108
+Quel est le reste de 47 divisé par 5 ? | 2 | 3 | 7 | 9
+Quelle fraction est égale à 1/2 ? | 2/4 | 1/4 | 2/3 | 3/4
+Comment écrit-on 7/10 en nombre décimal ? | 0,7 | 7,10 | 0,07 | 7,0
+Quel nombre est le plus grand ? | 3,5 | 3,45 | 3,09 | 3,1
+Quelle est l'aire d'un rectangle de 6 cm sur 4 cm ? | 24 cm² | 20 cm² | 10 cm² | 24 cm
+Comment s'appelle un angle plus petit qu'un angle droit ? | Aigu | Obtus | Plat | Plein
+Deux droites qui se coupent à angle droit sont… | perpendiculaires | parallèles | confondues | courbes
+Combien de millilitres y a-t-il dans 1 litre ? | 1 000 | 100 | 10 | 60
+## Histoire
+Quel roi des Francs se fait baptiser vers l'an 500 ? | Clovis | Charlemagne | Louis XIV | François Ier
+En quelle année Charlemagne est-il couronné empereur ? | 800 | 496 | 1214 | 1515
+Quelle dynastie commence avec Hugues Capet en 987 ? | Les Capétiens | Les Carolingiens | Les Bourbons | Les Mérovingiens
+Au Moyen Âge, qui possède un fief et protège ses vassaux ? | Le seigneur | Le paysan | Le moine | Le marchand
+Quel roi remporte la bataille de Bouvines en 1214 ? | Philippe Auguste | Louis XVI | Henri IV | Clovis
+Quel personnage aide Charles VII pendant la guerre de Cent Ans ? | Jeanne d'Arc | Aliénor d'Aquitaine | Catherine de Médicis | Anne de Bretagne
+En quelle année Christophe Colomb atteint-il l'Amérique ? | 1492 | 1515 | 1453 | 1789
+Quel roi signe l'édit de Nantes en 1598 ? | Henri IV | François Ier | Louis XIV | Louis IX
+Quel roi fait agrandir le château de Versailles et s'y installe ? | Louis XIV | Henri IV | Louis XIII | François Ier
+## Géographie
+Que montre l'échelle d'une carte ? | Le rapport entre la carte et la réalité | La température | Le nom des villes | Le relief seulement
+Quels sont les quatre points cardinaux ? | Nord, sud, est, ouest | Haut, bas, gauche, droite | Mer, montagne, plaine, ville | Matin, midi, soir, nuit
+Quel est le plus haut sommet des Alpes ? | Le mont Blanc | Le Vignemale | Le puy de Sancy | Le Ballon de Guebwiller
+Quel fleuve traverse Paris ? | La Seine | La Loire | Le Rhône | La Garonne
+Quel est le plus long fleuve de France métropolitaine ? | La Loire | La Seine | Le Rhône | La Garonne
+Dans quel territoire français se trouve Cayenne ? | La Guyane | La Martinique | La Réunion | Mayotte
+Quel moyen de transport pollue le moins ? | Le vélo | L'avion | La voiture à essence | Le camion
+Qu'est-ce qu'une agglomération ? | Une ville et ses banlieues | Un village isolé | Une chaîne de montagnes | Une forêt
+## Sciences et technologie
+Quel est le changement d'état de l'eau liquide en vapeur ? | La vaporisation | La fusion | La solidification | La condensation
+Quel organe pompe le sang ? | Le cœur | Le foie | Le poumon | L'estomac
+Quel animal est un vertébré ? | La grenouille | L'araignée | L'escargot | Le ver de terre
+Quelle énergie est renouvelable ? | L'énergie du vent | Le pétrole | Le charbon | Le gaz naturel
+Que fabriquent les plantes vertes grâce à la lumière ? | Leur matière organique | Du plastique | Des roches | Du fer
+Quelle partie de la fleur devient le fruit ? | Le pistil | Les pétales | La tige | Les étamines
+Comment sépare-t-on du sable et de l'eau ? | Par filtration | Avec un aimant | Par le froid | C'est impossible
+Quel matériau est attiré par un aimant ? | Le fer | Le bois | Le verre | Le plastique
+## Enseignement moral et civique
+Que veut dire « laïcité » ? | L'État est neutre et chacun est libre de croire ou non | Une seule religion est permise | Les religions sont interdites | L'école est payante
+Qui élit le maire ? | Le conseil municipal | Le président | Les élèves | Le préfet
+À quel âge peut-on voter en France ? | 18 ans | 16 ans | 21 ans | 14 ans
+Quel texte international protège les enfants depuis 1989 ? | La Convention des droits de l'enfant | Le Code de la route | L'édit de Nantes | Le Code civil
+Qu'est-ce qu'un préjugé ? | Une idée toute faite, sans preuve | Une décision de juge | Un vote | Un compliment
+Numéro d'aide contre le harcèlement ? | 3018 | 112 | 15 | 3949
+## Anglais
+Complète : « She … a sister. » | has | have | is | are
+Comment dit-on « jeudi » ? | Thursday | Tuesday | Saturday | Friday
+Quel est le pluriel de « a dog » ? | dogs | doges | dog | dogies
+Que veut dire « I can swim » ? | Je sais nager | J'aime nager | Je vais nager | Je nageais
+Comment dit-on « Il est trois heures » ? | It's three o'clock | It's three hours | He is three | It's three clock
+Que veut dire « breakfast » ? | petit déjeuner | dîner | goûter | casse-croûte du soir
+Quelle est la capitale du Royaume-Uni ? | London | Dublin | New York | Edinburgh
+## Arts et musique
+Quel peintre a peint « Les Tournesols » ? | Vincent van Gogh | Léonard de Vinci | Pablo Picasso | Claude Monet
+Quelles couleurs dit-on « chaudes » ? | Rouge, orange, jaune | Bleu, vert, violet | Noir, gris, blanc | Bleu, gris, blanc
+Quel est l'instrument de la famille des percussions ? | Le xylophone | Le violoncelle | La trompette | La clarinette
+Comment s'appelle un groupe de chanteurs ? | Un chœur | Un orchestre | Un quatuor à cordes | Un ballet
+Dans quelle ville se trouve le musée du Louvre ? | Paris | Lyon | Lille | Nantes
+## EPS
+Combien de joueurs une équipe de football a-t-elle sur le terrain ? | 11 | 7 | 15 | 9
+Comment appelle-t-on la nage sur le dos ? | Le dos crawlé | La brasse | Le papillon | L'apnée
+Que faut-il faire pour tenir longtemps en course ? | Garder une allure régulière | Partir à fond | S'arrêter souvent | Retenir son souffle
+Au judo, que porte-t-on ? | Un judogi | Un casque | Des palmes | Des crampons
+Quel aliment donne de l'énergie qui dure ? | Les pâtes | Les bonbons | Le soda | Les chips
+# CM2
+## Français
+Quel est le passé simple de « il mange » ? | il mangea | il mangeait | il a mangé | il mangera
+Quel est le plus-que-parfait de « je finis » ? | j'avais fini | j'ai fini | je finissais | j'aurai fini
+Accorde : « Les fleurs que j'ai … » (cueillir) | cueillies | cueilli | cueillis | cueillie
+Dans « Il parle à son ami », quelle est la fonction de « à son ami » ? | COI | COD | Sujet | Attribut
+Dans « Le ciel est bleu », quelle est la fonction de « bleu » ? | Attribut du sujet | COD | Sujet | Complément de lieu
+Choisis : « Je ne sais pas … il est. » | où | ou | hou | oux
+Choisis : « Il … lave les mains. » | se | ce | ceux | c'est
+Qu'est-ce qu'une métaphore ? | Une comparaison sans mot-outil | Une répétition | Une question | Un mensonge
+Quel est le conditionnel présent de « je voudrai » (vouloir) ? | je voudrais | je voulais | j'ai voulu | je veux
+Quel est le synonyme de « débuter » ? | commencer | terminer | détruire | reculer
+## Mathématiques
+Combien font 3,5 + 2,75 ? | 6,25 | 5,80 | 6,15 | 5,25
+Combien font 4,2 × 10 ? | 42 | 4,20 | 420 | 0,42
+Combien font 144 ÷ 12 ? | 12 | 14 | 11 | 24
+Combien font 25 % de 80 ? | 20 | 25 | 40 | 16
+Combien font 1/4 + 2/4 ? | 3/4 | 3/8 | 2/16 | 1/2
+Quel est le volume d'un cube de 3 cm d'arête ? | 27 cm³ | 9 cm³ | 18 cm³ | 12 cm³
+Quelle est l'aire d'un carré de 7 m de côté ? | 49 m² | 28 m² | 14 m² | 42 m²
+Une voiture roule à 90 km/h. Quelle distance en 2 h ? | 180 km | 45 km | 92 km | 200 km
+Quel nombre est divisible par 3 ? | 111 | 112 | 113 | 115
+4 stylos coûtent 6 €. Combien coûtent 10 stylos ? | 15 € | 12 € | 16 € | 24 €
+## Histoire
+En quelle année la Troisième République est-elle proclamée ? | 1870 | 1789 | 1848 | 1914
+Quel ministre rend l'école gratuite, laïque et obligatoire ? | Jules Ferry | Victor Hugo | Léon Blum | Jean Jaurès
+Quelle machine symbolise le début de l'âge industriel ? | La machine à vapeur | L'ordinateur | L'imprimerie | Le moulin à eau
+Quelles sont les dates de la Première Guerre mondiale ? | 1914-1918 | 1939-1945 | 1870-1871 | 1905-1910
+Comment appelle-t-on les soldats français des tranchées ? | Les poilus | Les grognards | Les mousquetaires | Les croisés
+Qui lance l'appel du 18 juin 1940 ? | Charles de Gaulle | Philippe Pétain | Jean Moulin | Winston Churchill
+Comment s'appelle l'extermination des Juifs par les nazis ? | La Shoah | L'Occupation | L'Exode | La Libération
+Quand a lieu le débarquement de Normandie ? | Le 6 juin 1944 | Le 8 mai 1945 | Le 11 novembre 1918 | Le 14 juillet 1940
+En quelle année les Françaises obtiennent-elles le droit de vote ? | 1944 | 1848 | 1905 | 1968
+## Géographie
+Combien d'États compte l'Union européenne en 2026 ? | 27 | 12 | 28 | 50
+Quelle est la monnaie de nombreux pays de l'Union européenne ? | L'euro | Le dollar | La livre | Le franc
+Combien y a-t-il de régions en France métropolitaine ? | 13 | 18 | 22 | 5
+Quels sont les cinq départements et régions d'outre-mer ? | Guadeloupe, Martinique, Guyane, La Réunion, Mayotte | Corse, Guadeloupe, Tahiti, Guyane, Mayotte | Martinique, Haïti, Corse, La Réunion, Guyane | Guyane, Suriname, Mayotte, Maurice, Guadeloupe
+Que signifie « recycler » ? | Transformer un déchet pour le réutiliser | Jeter dans la nature | Acheter du neuf | Brûler ses déchets
+Qu'est-ce qu'un écoquartier ? | Un quartier pensé pour l'environnement | Un quartier sans habitants | Un quartier très ancien | Un parc d'attractions
+Comment appelle-t-on un train français à grande vitesse ? | Le TGV | Le métro | Le RER | Le tramway
+À quoi sert une station d'épuration ? | À nettoyer les eaux usées | À produire du pétrole | À vendre de l'eau | À stocker des déchets
+## Sciences et technologie
+Combien de planètes compte le Système solaire ? | 8 | 9 | 7 | 10
+Pourquoi y a-t-il des saisons ? | L'axe de la Terre est incliné | La Lune cache le Soleil | Le Soleil s'éteint | La Terre s'arrête
+Où passent dans le sang les nutriments des aliments ? | L'intestin grêle | L'estomac | Les poumons | La bouche
+Où a lieu l'échange de dioxygène entre l'air et le sang ? | Les poumons | Le foie | L'intestin | Les reins
+À quelle température l'eau bout-elle au niveau de la mer ? | 100 °C | 0 °C | 50 °C | 37 °C
+Quel est le rôle des décomposeurs dans le sol ? | Transformer les restes d'êtres vivants | Chasser des proies | Produire de la lumière | Pondre des graines
+Que transforme une éolienne en électricité ? | L'énergie du vent | L'énergie du charbon | La lumière | La chaleur du sol
+Comment s'appelle la transformation du têtard en grenouille ? | La métamorphose | La germination | La digestion | La migration
+## Enseignement moral et civique
+Qui vote les lois en France ? | Le Parlement | Le maire | La police | Les juges
+Pour combien d'années le président de la République est-il élu ? | 5 ans | 7 ans | 4 ans | 10 ans
+En quelle année est écrite la Déclaration des droits de l'homme et du citoyen ? | 1789 | 1958 | 1905 | 1945
+Quelle loi sépare les Églises et l'État ? | La loi de 1905 | La loi de 1881 | La loi de 1944 | La loi de 2004
+Que veut dire « discriminer » ? | Traiter moins bien quelqu'un pour ce qu'il est | Choisir un menu | Aider un ami | Voter
+Quelle est la devise de l'Union européenne ? | Unie dans la diversité | Liberté, Égalité, Fraternité | Dieu et mon droit | Paix et travail
+## Anglais
+Complète : « He … football every day. » | plays | play | playing | is play
+Quel est le négatif de « I like tea » ? | I don't like tea | I not like tea | I doesn't like tea | I no like tea
+Que veut dire « There are two books » ? | Il y a deux livres | Ils sont deux livres | Voici deux livres à lire | Il a deux livres
+Comment dit-on « plus grand que » ? | taller than | tall that | more tall | tallest
+Que veut dire « my brother's bike » ? | le vélo de mon frère | mon frère à vélo | le frère de mon vélo | mes frères et vélos
+Comment dit-on « Combien ça coûte ? » ? | How much is it? | How many is it? | How old is it? | How are you?
+Que veut dire « He is wearing a hat » ? | Il porte un chapeau | Il a mangé un chat | Il a chaud | Il lave un chapeau
+## Arts et musique
+Quel peintre a peint « Impression, soleil levant » ? | Claude Monet | Paul Cézanne | Pablo Picasso | Eugène Delacroix
+Quel artiste a peint « Guernica » ? | Pablo Picasso | Salvador Dalí | Henri Matisse | Claude Monet
+Qui a composé « L'Hymne à la joie » ? | Beethoven | Mozart | Vivaldi | Bach
+Que signifie « piano » sur une partition ? | Jouer doucement | Jouer fort | Jouer vite | S'arrêter
+Qui a construit la tour de fer de 1889 à Paris ? | L'entreprise de Gustave Eiffel | Le Corbusier | Vauban | Auguste Rodin
+## EPS
+Combien de joueurs a une équipe de basket sur le terrain ? | 5 | 6 | 7 | 11
+Combien de joueurs a une équipe de rugby à XV sur le terrain ? | 15 | 13 | 11 | 7
+Au rugby, comment peut-on passer le ballon à la main ? | Vers l'arrière ou à plat | Vers l'avant | Seulement au sol | Seulement en hauteur
+Que mesure-t-on avec le pouls ? | Les battements du cœur | La force | La taille | La souplesse
+En course d'orientation, de quoi se sert-on ? | D'une carte et d'une boussole | D'un ballon | D'un filet | D'un chronomètre seul

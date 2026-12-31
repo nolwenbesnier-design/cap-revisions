@@ -1,0 +1,412 @@
+# Seconde
+## Français
+Combien de vers compte un sonnet ? | 14 | 12 | 10 | 16
+Combien de syllabes compte un alexandrin ? | 12 | 10 | 8 | 14
+Quel groupe de poètes du XVIe siècle réunit Ronsard et Du Bellay ? | La Pléiade | Le Parnasse | L'Oulipo | Le Cénacle
+Quelle règle impose un lieu, un jour et une action au théâtre classique ? | La règle des trois unités | La bienséance | La catharsis | La vraisemblance
+Qu'est-ce que la catharsis ? | La purification des passions par le spectacle | Un quiproquo | Le dénouement heureux | Un monologue comique
+Qu'est-ce qu'un narrateur omniscient ? | Il sait tout des personnages | Il est un personnage limité | Il ne décrit que l'extérieur | Il parle au lecteur en vers
+Qui a écrit « Phèdre » ? | Jean Racine | Pierre Corneille | Molière | Marivaux
+Quel mouvement littéraire Zola dirige-t-il ? | Le naturalisme | Le symbolisme | Le classicisme | Les Lumières
+Qui a écrit « Madame Bovary » ? | Gustave Flaubert | Honoré de Balzac | Stendhal | George Sand
+## Mathématiques
+Quelle est la forme développée de (a − b)² ? | a² − 2ab + b² | a² − b² | a² + 2ab + b² | a² − 2ab − b²
+À quel ensemble appartient √2 ? | Aux réels, pas aux rationnels | Aux rationnels | Aux entiers | Aux décimaux
+Quel est le coefficient directeur de la droite passant par A(1 ; 2) et B(3 ; 8) ? | 3 | 6 | 2 | 1/3
+Quelles sont les coordonnées du vecteur AB si A(2 ; 1) et B(5 ; −3) ? | (3 ; −4) | (−3 ; 4) | (7 ; −2) | (3 ; 4)
+Quelle est la solution de −2x + 6 > 0 ? | x < 3 | x > 3 | x < −3 | x > −3
+Une hausse de 10 % suivie d'une baisse de 10 % donne… | une baisse de 1 % | aucun changement | une hausse de 1 % | une baisse de 10 %
+La fonction carré est… | décroissante puis croissante | toujours croissante | toujours décroissante | croissante puis décroissante
+Quelle formule relie P(A ∪ B) aux autres probabilités ? | P(A) + P(B) − P(A ∩ B) | P(A) + P(B) | P(A) × P(B) | P(A) − P(B)
+Deux vecteurs (x ; y) et (x' ; y') sont colinéaires si… | xy' − x'y = 0 | xx' + yy' = 0 | x + x' = 0 | xy = x'y'
+Pour quelle valeur la fonction inverse n'est-elle pas définie ? | 0 | 1 | −1 | 10
+## Histoire-géographie
+Quel stratège symbolise la démocratie athénienne au Ve siècle av. J.-C. ? | Périclès | Alexandre | Auguste | Solon
+Quelle bataille navale voit gagner les Grecs sur les Perses en 480 av. J.-C. ? | Salamine | Marathon | Actium | Alésia
+Quel empereur favorise le christianisme et fonde Constantinople ? | Constantin | Auguste | Trajan | Néron
+Qui dirige la première circumnavigation, achevée sans lui en 1522 ? | Magellan | Christophe Colomb | Vasco de Gama | Jacques Cartier
+Quel savant défend l'héliocentrisme et est condamné en 1633 ? | Galilée | Newton | Ptolémée | Descartes
+Quelle révolution anglaise aboutit au Bill of Rights de 1689 ? | La Glorieuse Révolution | La révolution industrielle | La guerre des Deux-Roses | La révolution américaine
+En quelle année les États-Unis déclarent-ils leur indépendance ? | 1776 | 1789 | 1763 | 1801
+Qu'est-ce que la transition démographique ? | Le passage de fortes à de faibles natalité et mortalité | Une migration massive | Une hausse de la mortalité | Un changement de gouvernement
+Comment mesure-t-on le développement humain d'un pays ? | Avec l'IDH | Avec la superficie | Avec l'altitude | Avec le nombre de villes
+Qu'est-ce que la résilience d'une société face à un risque ? | Sa capacité à se relever après une catastrophe | Sa richesse | Le nombre de ses voisins | La force de l'aléa
+## Enseignement moral et civique
+Qu'est-ce qu'un État de droit ? | Un État soumis lui-même au droit | Un État sans loi | Un État dirigé par un seul homme | Un État sans juge
+Qui contrôle que les lois respectent la Constitution ? | Le Conseil constitutionnel | Le Sénat | La Cour des comptes | Le préfet
+Quelle autorité protège les données personnelles en France ? | La CNIL | L'Arcom | L'INSEE | La HATVP
+Quel texte de 1948 proclame des droits universels ? | La Déclaration universelle des droits de l'homme | Le traité de Rome | La Charte de l'environnement | Le Code civil
+Quelle loi encadre la liberté de la presse ? | La loi du 29 juillet 1881 | La loi de 1905 | La loi de 1901 | La loi de 1975
+Quelle loi garantit la liberté d'association ? | La loi de 1901 | La loi de 1881 | La loi de 1936 | La loi de 1884
+## SES
+Que mesure le PIB ? | La richesse produite dans un pays en un an | Le bonheur des habitants | Les impôts | Les exportations seules
+Comment calcule-t-on la valeur ajoutée ? | Production − consommations intermédiaires | Ventes + salaires | Prix × quantité | Production + stocks
+Sur un marché, si le prix monte, la demande… | baisse en général | monte toujours | est nulle | ne change jamais
+Qu'est-ce qu'une externalité négative ? | Un effet nuisible sur d'autres, non payé | Une perte d'entreprise | Une taxe | Une baisse de prix
+Qu'est-ce que la socialisation ? | L'apprentissage des normes et valeurs de la société | Le partage des entreprises | L'inscription à un réseau | La hausse des impôts
+Que désigne une corrélation ? | Un lien statistique, pas forcément une cause | Une cause certaine | Une erreur de calcul | Un hasard pur
+Quel mode de scrutin élit le président français ? | Majoritaire à deux tours | Proportionnel | Majoritaire à un tour | Indirect
+Un diplôme agit sur l'emploi : en général, il… | réduit le risque de chômage | augmente le chômage | n'a aucun effet | supprime le salaire
+## SVT
+De quoi est formée la molécule d'ADN ? | De deux brins de nucléotides | D'acides aminés | De lipides | De glucides seuls
+Quelle base s'associe à l'adénine dans l'ADN ? | La thymine | La cytosine | La guanine | L'uracile
+Quel organite réalise la photosynthèse ? | Le chloroplaste | La mitochondrie | Le noyau | La vacuole
+Quel organite réalise l'essentiel de la respiration cellulaire ? | La mitochondrie | Le chloroplaste | Le ribosome | La paroi
+Qu'est-ce qu'une mutation ? | Une modification de la séquence d'ADN | Une division cellulaire | Une maladie | Une hormone
+Qu'est-ce que la dérive génétique ? | Une variation au hasard de la fréquence des allèles | Une sélection des plus forts | Un déplacement de continents | Un clonage
+Que forment les sédiments compactés avec le temps ? | Une roche sédimentaire | Du granite | Du basalte | Du magma
+Quels composants forment un sol ? | Matière minérale et matière organique | Du sable seul | De l'eau seule | Du magma
+Quel est l'agent du paludisme ? | Un parasite, le Plasmodium | Un virus | Une bactérie | Un champignon
+## Physique-chimie
+Quel est le nombre d'Avogadro environ ? | 6,02 × 10²³ mol⁻¹ | 3,00 × 10⁸ mol⁻¹ | 9,81 mol⁻¹ | 1,6 × 10⁻¹⁹ mol⁻¹
+Quelle relation donne la quantité de matière ? | n = m ÷ M | n = m × M | n = M ÷ m | n = V × m
+Quelle relation donne la concentration en masse ? | C = m ÷ V | C = m × V | C = V ÷ m | C = n × V
+Que veut dire le numéro atomique Z ? | Le nombre de protons | Le nombre de neutrons | Le nombre de nucléons | La masse
+Des isotopes ont… | autant de protons, mais pas autant de neutrons | le même nombre de neutrons seulement | des charges opposées | des symboles différents
+Un système soumis à des forces qui se compensent est… | immobile ou en mouvement rectiligne uniforme | toujours en chute | toujours accéléré | toujours immobile
+Quelle est la loi de Snell-Descartes pour la réfraction ? | n₁ sin i₁ = n₂ sin i₂ | n₁ i₁ = n₂ + i₂ | sin i₁ = sin i₂ | n₁ cos i₁ = n₂ cos i₂
+Quel intervalle de fréquences l'oreille humaine perçoit-elle ? | Environ 20 Hz à 20 kHz | 2 Hz à 200 Hz | 20 kHz à 2 MHz | 200 Hz à 1 MHz
+Quelle relation relie période et fréquence ? | f = 1 ÷ T | f = T | f = 2T | f = T²
+## SNT
+Que fait le protocole TCP ? | Il assure la livraison des paquets de données | Il affiche les images | Il crée les adresses postales | Il chiffre les mots de passe
+À quoi sert le DNS ? | À associer un nom de domaine à une adresse IP | À envoyer des courriels | À stocker des photos | À bloquer les virus
+Quel langage décrit la structure d'une page web ? | HTML | CSS | Python | SQL
+Quel langage décrit l'apparence d'une page web ? | CSS | HTML | HTTP | CSV
+Qui a inventé le Web en 1989 ? | Tim Berners-Lee | Bill Gates | Alan Turing | Steve Jobs
+Combien de satellites faut-il au minimum pour une position GPS précise ? | 4 | 1 | 2 | 12
+Que contiennent les métadonnées d'une photo ? | La date, le lieu ou l'appareil | Les visages seulement | Le prix | Le mot de passe
+Combien de valeurs différentes code un octet ? | 256 | 8 | 100 | 1 024
+## Anglais
+Complète : « By the time we arrived, the film … » | had started | has started | starts | was start
+Que veut dire « He must have left » ? | Il a dû partir | Il doit partir | Il aurait dû partir | Il peut partir
+Complète : « I'm interested … history. » | in | on | at | for
+Complète : « She suggested … a taxi. » | taking | to take | take | took
+Que veut dire « actually » ? | en fait | actuellement | bientôt | rarement
+Que veut dire « whereas » ? | tandis que | où que | puisque | dès que
+Au discours indirect : « I am tired » donne… | She said she was tired | She said she is been tired | She said I am tired | She told she tired
+## Espagnol
+Complète : « Si tuviera dinero, … una casa. » | compraría | compraré | compro | compraba
+Quel est le passé composé de « hacer » avec « yo » ? | he hecho | he hacido | ha hecho | hice
+Que veut dire « Acabo de llegar » ? | Je viens d'arriver | Je vais arriver | J'arrête d'arriver | Je suis arrivé hier
+Complète : « Es necesario que … más. » (estudiar, vosotros) | estudiéis | estudiáis | estudiad | estudiaréis
+Que veut dire « sin embargo » ? | cependant | sans bateau | donc | ainsi
+Que veut dire « seguir + gérondif » ? | continuer à faire | commencer à faire | arrêter de faire | venir de faire
+## EPS
+Quelle filière énergétique domine dans une course de 30 minutes ? | Aérobie | Anaérobie alactique | Anaérobie lactique | Aucune
+Quel est le rôle de l'échauffement articulaire ? | Mobiliser et préparer les articulations | Fatiguer les muscles | Perdre du poids | Remplacer l'effort
+Que désigne le terme VO₂ max ? | La consommation maximale d'oxygène | Le poids maximal soulevé | La vitesse du vent | Le pouls au repos
+En musculation, que faut-il d'abord maîtriser ? | La posture et le mouvement | La charge maximale | La vitesse | Le nombre de machines
+Que faire si une victime ne respire plus ? | Appeler le 15 ou le 112, masser et chercher un défibrillateur | La mettre assise | Lui donner à boire | Attendre
+# Première
+## Français
+Quelle est la structure habituelle d'un commentaire littéraire ? | Introduction, axes d'analyse, conclusion | Thèse, antithèse, résumé | Narration seule | Liste de figures
+Que fait-on dans une explication linéaire ? | On commente le texte dans l'ordre | On résume l'œuvre entière | On compare deux auteurs | On invente une suite
+Combien de temps dure la préparation de l'oral de français ? | 30 minutes | 10 minutes | 1 heure | 2 heures
+Qui a écrit « Les Fleurs du mal » ? | Charles Baudelaire | Arthur Rimbaud | Paul Verlaine | Stéphane Mallarmé
+Quel poète a écrit « Alcools » ? | Guillaume Apollinaire | Paul Éluard | Francis Ponge | Victor Hugo
+Qu'est-ce qu'un enjambement ? | Une phrase qui se poursuit au vers suivant | Une rime intérieure | Une strophe de trois vers | Un vers sans rime
+Qu'est-ce que le registre pathétique ? | Il cherche à émouvoir, à faire pitié | Il fait rire | Il fait peur | Il explique
+Qui a écrit la « Déclaration des droits de la femme et de la citoyenne » ? | Olympe de Gouges | Simone de Beauvoir | George Sand | Madame de La Fayette
+Que veut dire « argument d'autorité » ? | S'appuyer sur une personne reconnue | Donner un ordre | Raconter une histoire | Attaquer l'adversaire
+Quelle est la valeur du subjonctif dans « Qu'il vienne ! » ? | L'ordre ou le souhait | Le fait certain | Le passé | La cause
+## Mathématiques (spécialité)
+Quel est le discriminant de ax² + bx + c ? | b² − 4ac | b² + 4ac | 2a − b | −b ÷ 2a
+Combien de racines réelles si le discriminant est négatif ? | 0 | 1 | 2 | Une infinité
+Quelle est la dérivée de x³ ? | 3x² | x² | 3x | x⁴ ÷ 4
+Quelle est la dérivée de 1/x ? | −1/x² | 1/x² | ln x | −1/x
+Quelle est la dérivée de exp(x) ? | exp(x) | x exp(x − 1) | 1/x | exp(x − 1)
+Suite arithmétique de premier terme u₀ et de raison r : uₙ = ? | u₀ + n × r | u₀ × rⁿ | u₀ + rⁿ | n × u₀ + r
+Suite géométrique de premier terme u₀ et de raison q : uₙ = ? | u₀ × qⁿ | u₀ + n × q | u₀ × n × q | u₀ + qⁿ
+Combien vaut 1 + 2 + … + n ? | n(n + 1) ÷ 2 | n² ÷ 2 | n(n − 1) | 2n + 1
+Deux vecteurs non nuls sont orthogonaux si leur produit scalaire est… | nul | égal à 1 | positif | négatif
+Comment calcule-t-on P(B) sachant A ? | P(A ∩ B) ÷ P(A) | P(A ∩ B) ÷ P(B) | P(A) × P(B) | P(A) + P(B)
+Combien vaut cos(π/3) ? | 1/2 | √3/2 | √2/2 | 0
+## Mathématiques (tronc commun)
+Par combien multiplie-t-on pour une baisse de 15 % ? | 0,85 | 1,15 | 0,15 | 15
+Un prix passe de 50 € à 60 €. Quel est le taux d'évolution ? | +20 % | +10 % | +16,7 % | +60 %
+Une population double tous les ans. Quel modèle convient ? | Exponentiel | Linéaire | Constant | Affine décroissant
+Que donne la dérivée d'une fonction en un point ? | La pente de la tangente | L'aire sous la courbe | L'image du point | L'ordonnée à l'origine
+Si f'(x) > 0 sur un intervalle, f y est… | croissante | décroissante | constante | nulle
+Dans un tableau croisé, qu'est-ce qu'une fréquence conditionnelle ? | Une part calculée sur une ligne ou une colonne | Le total général | La moyenne | Une différence
+## Histoire-géographie
+Quel congrès réorganise l'Europe en 1815 ? | Le congrès de Vienne | Le congrès de Berlin | La conférence de Yalta | Le congrès de Tours
+Quelle révolution installe la Deuxième République ? | La révolution de février 1848 | Les Trois Glorieuses de 1830 | La Commune de 1871 | La révolution de 1789
+Qui fait le coup d'État du 2 décembre 1851 ? | Louis-Napoléon Bonaparte | Napoléon Ier | Adolphe Thiers | Louis-Philippe
+Qui dirige l'unification de l'Allemagne en 1871 ? | Bismarck | Cavour | Metternich | Garibaldi
+Quel événement déclenche la crise de l'été 1914 ? | L'assassinat de François-Ferdinand | L'invasion de la Pologne | Le naufrage du Lusitania | La révolution russe
+Quel génocide débute en 1915 dans l'Empire ottoman ? | Le génocide des Arméniens | La Shoah | Le génocide des Tutsi | Le génocide des Herero
+Qu'est-ce que la métropolisation ? | La concentration des hommes et des activités dans les grandes villes | Le retour à la campagne | La construction du métro | La baisse des villes
+Qu'est-ce qu'un espace productif ? | Un espace aménagé pour une activité économique | Un espace naturel protégé | Un quartier résidentiel | Un désert
+Comment appelle-t-on la baisse de l'industrie dans une région ? | La désindustrialisation | La tertiarisation agricole | La gentrification | L'urbanisation
+## Enseignement moral et civique
+Qu'est-ce que la cohésion sociale ? | Ce qui maintient les liens entre les membres d'une société | L'uniformité des opinions | La croissance économique | Le nombre d'associations
+En quelle année la Sécurité sociale est-elle créée en France ? | 1945 | 1936 | 1958 | 1905
+Que signifie la parité ? | L'égale représentation des femmes et des hommes | L'égalité des salaires dans le monde | Le partage des voix | Un nombre pair d'élus
+Quel est le principe des impôts progressifs ? | Le taux augmente avec le revenu | Tout le monde paie la même somme | Seuls les pauvres paient | Le taux baisse avec le revenu
+Quelle loi de 2005 défend l'égalité des chances des personnes handicapées ? | La loi du 11 février 2005 | La loi de 1901 | La loi Veil | La loi Evin
+Que signifie l'engagement ? | Agir pour une cause ou pour la collectivité | Obéir sans réfléchir | Signer un bail | Rester neutre
+## Enseignement scientifique
+Quel est l'élément chimique le plus abondant dans l'Univers ? | L'hydrogène | L'oxygène | Le carbone | Le fer
+Quelle réaction produit l'énergie du Soleil ? | La fusion nucléaire | La fission nucléaire | La combustion | La photosynthèse
+Qu'est-ce que l'albédo ? | La part de lumière réfléchie par une surface | La température du sol | L'épaisseur de l'air | La taille d'une planète
+Quel est l'âge de la Terre environ ? | 4,57 milliards d'années | 4,57 millions d'années | 13,8 milliards d'années | 65 millions d'années
+Si la demi-vie est de 10 ans, que reste-t-il après 20 ans ? | Un quart | La moitié | Un dixième | Rien
+Qu'est-ce qu'un cristal ? | Un solide dont les entités sont ordonnées | Un liquide figé en désordre | Un gaz froid | Un mélange d'huiles
+Quel savant grec a estimé la circonférence de la Terre ? | Ératosthène | Pythagore | Archimède | Platon
+Quel intervalle a un rapport de fréquences égal à 2 ? | L'octave | La quinte | La quarte | Le ton
+## Physique-chimie (spécialité)
+Quelle est l'unité de la concentration en quantité de matière ? | mol·L⁻¹ | g·mol⁻¹ | L·mol⁻¹ | mol·kg
+Quelle relation donne l'absorbance (loi de Beer-Lambert) ? | A = ε × l × C | A = C ÷ l | A = ε + l + C | A = m ÷ V
+Un oxydant est une espèce qui… | capte des électrons | cède des électrons | cède des protons | capte des neutrons
+À l'équivalence d'un titrage, les réactifs sont… | dans les proportions stœchiométriques | tous en excès | absents dès le début | à volumes égaux
+Que désigne le réactif limitant ? | Celui qui est épuisé en premier | Le plus cher | Celui qui reste | Le catalyseur
+Quelle est l'expression de l'énergie potentielle de pesanteur ? | m × g × z | ½ m v² | m × g ÷ z | F × v
+L'énergie mécanique est conservée si… | seules des forces conservatives travaillent | les frottements sont forts | la masse varie | la vitesse est nulle
+Quelle relation relie célérité, longueur d'onde et fréquence ? | v = λ × f | v = λ ÷ f | v = f ÷ λ | v = λ + f
+Quelle est la relation de conjugaison d'une lentille mince ? | 1/OA' − 1/OA = 1/f' | OA' − OA = f' | OA × OA' = f' | 1/OA' + OA = f'
+Quelle est l'énergie d'un photon ? | E = h × ν | E = m × g × h | E = ½ m v² | E = U × I
+## SVT (spécialité)
+Quelle division donne deux cellules génétiquement identiques ? | La mitose | La méiose | La fécondation | La transduction
+Quelle molécule est copiée à partir de l'ADN lors de la transcription ? | L'ARN | Une protéine | Un lipide | Un glucide
+Combien de nucléotides forment un codon ? | 3 | 2 | 4 | 20
+Où a lieu la traduction ? | Dans le cytoplasme, sur les ribosomes | Dans le noyau | Dans la vacuole | Dans la membrane
+Quelle est la nature d'une enzyme ? | Le plus souvent une protéine | Un sucre | Un sel minéral | Un lipide
+Quelle roche forme surtout la croûte océanique sous les sédiments ? | Basalte et gabbro | Granite | Calcaire | Grès
+Quelle zone voit une plaque plonger sous une autre ? | La subduction | La dorsale | Le rift | Le point chaud
+Quel système immunitaire réagit immédiatement ? | L'immunité innée | L'immunité adaptative | La mémoire immunitaire | La vaccination
+Quel est un signe de la réaction inflammatoire ? | La rougeur | La perte de cheveux | La toux seule | La cécité
+## SES (spécialité)
+Quel marché a de nombreux vendeurs et acheteurs sans pouvoir sur les prix ? | La concurrence parfaite | Le monopole | L'oligopole | Le duopole
+Qu'est-ce qu'un monopole ? | Un marché avec un seul vendeur | Un marché avec un seul acheteur | Un marché sans prix | Un marché public
+Qu'est-ce que l'asymétrie d'information ? | Un acteur en sait plus que l'autre | Tous ont la même information | Une publicité mensongère toujours illégale | Un prix fixe
+Qui crée la monnaie par le crédit ? | Les banques commerciales | Les ménages | Les mairies | Les assurances
+Quel est le rôle d'une banque centrale ? | Contrôler la création monétaire et la stabilité des prix | Vendre des maisons | Fixer les impôts | Payer les salaires
+Qui distingue solidarité mécanique et solidarité organique ? | Émile Durkheim | Karl Marx | Max Weber | Pierre Bourdieu
+Qu'est-ce que la déviance ? | La transgression d'une norme sociale | Une maladie | Une infraction uniquement | Une mode
+Que désigne l'abstention ? | Le fait de ne pas aller voter | Le vote blanc | Le vote nul | Le vote par procuration
+## HGGSP
+Quel penseur a écrit « De la démocratie en Amérique » ? | Alexis de Tocqueville | Benjamin Constant | Montesquieu | Machiavel
+Quel pays passe à la démocratie après la mort de Franco en 1975 ? | L'Espagne | Le Portugal | La Grèce | L'Italie
+Que désigne le soft power ? | Le pouvoir d'influencer par l'attraction | La force militaire | Le pouvoir du juge | Une sanction économique
+Qui a formulé l'idée de soft power ? | Joseph Nye | Samuel Huntington | Raymond Aron | Francis Fukuyama
+Quel mur sert de symbole des frontières de la guerre froide ? | Le mur de Berlin | Le mur d'Hadrien | La ligne Maginot | La Grande Muraille
+Quel espace permet de circuler sans contrôle entre des pays européens ? | L'espace Schengen | L'OTAN | La zone euro | Le Conseil de l'Europe
+Quelle affaire illustre le rôle de la presse vers 1898, avec « J'accuse…! » ? | L'affaire Dreyfus | Le Watergate | L'affaire Stavisky | L'affaire Panama
+Quel conflit religieux et politique divise la France de 1562 à 1598 ? | Les guerres de Religion | La Fronde | La guerre de Cent Ans | La guerre de Trente Ans
+## HLP
+Quels thèmes structurent l'année de première en HLP ? | Les pouvoirs de la parole et les représentations du monde | La recherche de soi et l'humanité en question | L'art et la technique | La justice et l'État
+Qui sont les sophistes ? | Des maîtres de l'éloquence en Grèce antique | Des prêtres romains | Des scientifiques arabes | Des poètes médiévaux
+Quel philosophe critique la rhétorique dans le « Gorgias » ? | Platon | Aristote | Cicéron | Épicure
+Quels sont les trois moyens de persuader selon Aristote ? | Ethos, pathos, logos | Bien, beau, vrai | Corps, âme, esprit | Thèse, antithèse, synthèse
+Qui a écrit « Des cannibales » dans les « Essais » ? | Montaigne | Descartes | Pascal | Rousseau
+Quel philosophe parle des animaux-machines ? | Descartes | Montaigne | Diderot | Hume
+## NSI
+Quelle est l'écriture binaire de 13 ? | 1101 | 1011 | 1110 | 1001
+Quelle est la valeur décimale de l'hexadécimal 1F ? | 31 | 16 | 25 | 115
+En Python, que renvoie len([4, 5, 6]) ? | 3 | 2 | 15 | 6
+En Python, quel est l'indice du premier élément d'une liste ? | 0 | 1 | −1 | None
+En Python, que vaut 17 % 5 ? | 2 | 3 | 3,4 | 85
+Quelle structure associe des clés à des valeurs ? | Le dictionnaire | Le tuple | La chaîne | L'entier
+Quel est le coût de la recherche dichotomique dans un tableau trié ? | Logarithmique | Linéaire | Quadratique | Exponentiel
+Quel est le coût du tri par sélection ? | Quadratique | Linéaire | Logarithmique | Constant
+Quel algorithme choisit la meilleure option à chaque étape ? | Un algorithme glouton | Une recherche dichotomique | Un tri par insertion | Un hachage
+## Sciences de l'ingénieur
+Quel diagramme SysML montre les besoins à satisfaire ? | Le diagramme des exigences | Le diagramme d'état | Le schéma électrique | Le graphe des liaisons
+Quelle est la puissance d'un moteur en rotation ? | P = C × ω | P = C ÷ ω | P = m × g | P = U ÷ I
+Comment calcule-t-on un rendement ? | Puissance utile ÷ puissance absorbée | Puissance absorbée ÷ puissance utile | Utile + absorbée | Énergie × temps
+Combien de degrés de liberté a une liaison pivot ? | 1 | 2 | 3 | 6
+Combien de degrés de liberté a un solide libre dans l'espace ? | 6 | 3 | 4 | 2
+Que fait un convertisseur analogique-numérique ? | Il transforme un signal continu en nombres | Il amplifie le son | Il stocke l'énergie | Il change le sens du courant
+## Anglais
+Complète : « If I had known, I … you. » | would have told | would tell | will tell | had told
+Que veut dire « unless » ? | à moins que | même si | pourvu que | jusqu'à
+Complète : « I wish I … more time. » | had | have | would have had | will have
+Complète : « She is used to … early. » | getting up | get up | got up | gets up
+Que veut dire « eventually » ? | finalement | éventuellement | rarement | récemment
+Complète : « Not only … late, but he forgot the keys. » | was he | he was | he is | did he was
+## Espagnol
+Complète : « Aunque … , saldré. » (hypothèse, llover) | llueva | llueve | lloverá | llovió
+Que veut dire « ojalá » ? | pourvu que, si seulement | dommage | jamais | peut-être pas
+Quel est l'impératif de « decir » avec « tú » ? | di | dice | diga | dé
+Complète : « Pidió que … » (venir, ellos) | vinieran | vienen | vendrían | vendrán
+Que veut dire « echar de menos » ? | regretter l'absence de quelqu'un | jeter moins | diminuer | rejeter
+Quel est le contraire de « siempre » ? | nunca | a veces | también | todavía
+## LLCER anglais
+Qui a écrit « Romeo and Juliet » ? | William Shakespeare | Charles Dickens | Jane Austen | Oscar Wilde
+Qui a écrit « Pride and Prejudice » ? | Jane Austen | Emily Brontë | Mary Shelley | Virginia Woolf
+Qui a écrit « Frankenstein » ? | Mary Shelley | Bram Stoker | Edgar Allan Poe | Robert Louis Stevenson
+Qui a prononcé le discours « I have a dream » ? | Martin Luther King | Malcolm X | Barack Obama | Abraham Lincoln
+Que désigne l'expression « stiff upper lip » ? | Le fait de cacher ses émotions | Un accent du Nord | Un plat anglais | Un uniforme
+Dans quel siècle se place l'époque victorienne ? | Le XIXe siècle | Le XVIe siècle | Le XXe siècle | Le XVIIIe siècle
+## EPS
+Comment appelle-t-on le fait de prévoir sa charge d'entraînement dans le temps ? | La planification | La récupération | L'arbitrage | L'improvisation
+Que veut dire la surcompensation ? | Une amélioration après effort et repos | Un repas trop riche | Une blessure | Un effort sans pause
+Quel type de contraction maintient une position sans bouger ? | Isométrique | Concentrique | Excentrique | Pliométrique
+Que mesure l'échelle RPE ? | L'effort ressenti | La taille du muscle | Le poids du corps | La distance
+Quel nutriment sert surtout à réparer les muscles ? | Les protéines | Les fibres | Le sel | L'eau gazeuse
+# Terminale
+## Philosophie
+Combien de notions sont au programme de la voie générale ? | 17 | 7 | 10 | 25
+Qui a écrit « Je pense, donc je suis » ? | Descartes | Kant | Platon | Nietzsche
+Quel philosophe raconte l'allégorie de la caverne ? | Platon | Aristote | Socrate | Épictète
+Quelle est la formule de l'impératif catégorique de Kant ? | Agis selon une maxime que tu peux vouloir universelle | Cherche ton plaisir | Obéis toujours au plus fort | Suis la nature
+Quel philosophe affirme que « l'existence précède l'essence » ? | Sartre | Hegel | Leibniz | Spinoza
+Qui a développé la théorie de l'inconscient psychique ? | Freud | Bergson | Comte | Marx
+Selon Hobbes, l'état de nature est… | une guerre de tous contre tous | un âge d'or paisible | un État parfait | une république
+Qui a écrit « Du contrat social » ? | Rousseau | Locke | Hobbes | Montesquieu
+Pour Popper, une théorie scientifique doit être… | réfutable | prouvée pour toujours | agréable | évidente
+Que distingue le stoïcien Épictète ? | Ce qui dépend de nous et ce qui n'en dépend pas | Le corps et la machine | Le beau et l'utile | Le maître et le roi
+Quelle est la différence entre « en fait » et « en droit » ? | Ce qui est et ce qui doit être | Le vrai et le faux | Le passé et l'avenir | Le corps et l'esprit
+## Histoire-géographie
+Quelle crise commence avec le krach de Wall Street ? | La crise de 1929 | Le choc pétrolier de 1973 | La crise de 2008 | La crise de Suez
+Quel pacte est signé par Hitler et Staline en août 1939 ? | Le pacte germano-soviétique | Le pacte d'acier | Le pacte de Varsovie | Le pacte Briand-Kellogg
+Quelle conférence de janvier 1942 organise la « solution finale » ? | La conférence de Wannsee | La conférence de Yalta | La conférence de Munich | La conférence de Potsdam
+Quel plan américain aide l'Europe à partir de 1947-1948 ? | Le plan Marshall | Le plan Schuman | Le New Deal | Le plan Dawes
+Quelle conférence réunit des pays d'Asie et d'Afrique en 1955 ? | Bandung | Genève | Évian | San Francisco
+Quel traité crée l'Union européenne en 1992 ? | Le traité de Maastricht | Le traité de Rome | Le traité de Lisbonne | L'Acte unique
+Qui défend la loi de 1975 qui dépénalise l'avortement ? | Simone Veil | Gisèle Halimi | Robert Badinter | Françoise Giroud
+En quelle année la peine de mort est-elle abolie en France ? | 1981 | 1974 | 1968 | 1995
+Quelle part du commerce mondial passe par la mer, en volume ? | Plus de 80 % | Environ 20 % | Environ 50 % | Moins de 10 %
+Quel détroit relie l'océan Indien à la mer de Chine méridionale ? | Malacca | Gibraltar | Béring | Ormuz
+Combien de milles nautiques mesure au maximum une ZEE depuis la côte ? | 200 | 12 | 24 | 500
+## Enseignement moral et civique
+Quel est un critère d'une démocratie libérale ? | Des élections libres et le pluralisme | Un parti unique | La censure | Un chef à vie
+Qu'est-ce que l'abstention différentielle ? | Des groupes votent moins que d'autres | Tout le monde s'abstient | Un vote compté deux fois | Un vote à distance
+Quelle cour protège les droits de l'homme à Strasbourg ? | La Cour européenne des droits de l'homme | La Cour de justice de l'Union européenne | La Cour pénale internationale | La Cour de cassation
+Quelle institution européenne est élue directement par les citoyens ? | Le Parlement européen | La Commission européenne | Le Conseil européen | La Banque centrale européenne
+Qu'est-ce que la désinformation ? | La diffusion volontaire de fausses informations | Une erreur corrigée | Un manque d'accès à Internet | Un article d'opinion signé
+Quel référendum permet aux parlementaires, soutenus par des électeurs, de proposer une loi ? | Le référendum d'initiative partagée | Le plébiscite | La motion de censure | Le droit de pétition local
+## Enseignement scientifique
+Quel est le principal gaz à effet de serre émis par les activités humaines ? | Le dioxyde de carbone | Le dioxygène | L'argon | Le diazote
+En diminuant l'albédo, la fonte des glaces renforce…  | Le réchauffement | Le refroidissement | La gravité | Les marées
+Quelle loi décrit les proportions génétiques stables d'une grande population ? | Hardy-Weinberg | Mendel et Darwin | Malthus | Ohm
+Quel modèle décrit une population de croissance géométrique ? | Le modèle de Malthus | Le modèle affine de Thalès | Le modèle de Bohr | Le modèle de Wegener
+Dans un alternateur, que se passe-t-il ? | L'énergie mécanique devient électrique | L'énergie électrique devient lumière | La chaleur devient masse | Rien ne se convertit
+Comment réduit-on les pertes dans les lignes électriques ? | En augmentant la tension | En augmentant l'intensité | En allongeant les lignes | En chauffant les câbles
+Quelle espèce humaine a coexisté avec Homo sapiens en Europe ? | Homo neanderthalensis | Australopithecus | Homo habilis | Toumaï
+Que fait l'apprentissage automatique ? | Il ajuste un modèle à partir de données | Il suit un livre | Il remplace l'électricité | Il apprend sans données
+## Mathématiques (spécialité)
+Quelle est la dérivée de ln(x) ? | 1/x | exp(x) | −1/x² | x ln x
+Quelle est une primitive de 2x ? | x² | 2 | x | 2x²
+Combien vaut ln(ab), pour a et b positifs ? | ln a + ln b | ln a × ln b | ln(a + b) | ln a − ln b
+Quelle est la limite de exp(x) ÷ x quand x tend vers +∞ ? | +∞ | 0 | 1 | e
+Quelle est la limite de qⁿ si −1 < q < 1 ? | 0 | 1 | +∞ | q
+Si f est convexe, sa dérivée f' est… | croissante | décroissante | constante | négative
+Quelle est l'espérance d'une loi binomiale B(n ; p) ? | np | np(1 − p) | n + p | p ÷ n
+Combien y a-t-il de façons de choisir 2 élèves parmi 5 ? | 10 | 20 | 25 | 7
+Combien vaut l'intégrale de 0 à 1 de x² ? | 1/3 | 1/2 | 1 | 2
+Quel théorème prouve l'existence d'une solution de f(x) = k ? | Le théorème des valeurs intermédiaires | Le théorème de Thalès | Le théorème de Bézout | L'inégalité triangulaire
+Quelles sont les solutions de y' = ay ? | C exp(ax) | C exp(−a) x | ax + C | C ln(ax)
+## Mathématiques complémentaires
+Que représente la droite des moindres carrés ? | La tendance linéaire d'un nuage de points | L'aire du nuage | Le nombre de points | La médiane
+Quelle est l'espérance de la loi exponentielle de paramètre λ ? | 1/λ | λ | λ² | 1/λ²
+Quelle est la densité de la loi uniforme sur [a ; b] ? | 1 ÷ (b − a) | b − a | 1 ÷ (a + b) | (a + b) ÷ 2
+Que veut dire une loi « sans mémoire » ? | La durée déjà écoulée ne change pas la suite | On oublie les données | La loi est constante | La moyenne est nulle
+Si f'' > 0, la courbe est… | convexe | concave | décroissante | droite
+Que cherche-t-on avec un seuil dans une suite ? | Le premier rang où une condition est atteinte | La raison | Le dernier terme | La somme infinie
+## Mathématiques expertes
+Combien vaut i² ? | −1 | 1 | i | −i
+Quel est le conjugué de 3 + 2i ? | 3 − 2i | −3 + 2i | −3 − 2i | 2 + 3i
+Quel est le module de 3 + 4i ? | 5 | 7 | 25 | 1
+Quel théorème relie nombres premiers entre eux et au + bv = 1 ? | Le théorème de Bézout | Le théorème de Rolle | Le théorème de Pythagore | Le théorème de Moivre
+Que dit le petit théorème de Fermat pour p premier ne divisant pas a ? | aᵖ⁻¹ ≡ 1 (mod p) | aᵖ ≡ 0 (mod p) | a ≡ p (mod 1) | aᵖ⁻¹ ≡ 0 (mod p)
+Quand une matrice 2 × 2 est-elle inversible ? | Quand son déterminant est non nul | Quand elle est diagonale | Quand son déterminant est nul | Toujours
+## Physique-chimie (spécialité)
+Quelle est la définition du pH, avec c° = 1 mol/L ? | −log([H₃O⁺] ÷ c°) | log([H₃O⁺] ÷ c°) | −ln([HO⁻] ÷ c°) | [H₃O⁺] ÷ c°
+Selon Brønsted, un acide est une espèce qui… | cède un proton H⁺ | capte un proton H⁺ | cède un électron | capte un neutron
+Quelle est la deuxième loi de Newton à masse constante ? | ΣF = m × a | ΣF = m × v | ΣF = 0 toujours | F = m ÷ a
+Quelle est la nature de la trajectoire d'un projectile sans frottement ? | Une parabole | Un cercle | Une droite | Une ellipse
+Quelle est la constante de temps d'un circuit RC ? | τ = R × C | τ = R ÷ C | τ = C ÷ R | τ = R + C
+Pour une réaction d'ordre 1, le temps de demi-réaction est… | indépendant de la concentration initiale | proportionnel à la concentration | nul | infini
+Que fait un catalyseur ? | Il accélère la réaction sans changer l'état final | Il augmente le rendement final | Il est consommé | Il refroidit le milieu
+Que compare-t-on à K pour connaître le sens d'évolution ? | Le quotient de réaction Qr | Le pH seul | La masse molaire | L'absorbance
+Quelle est la troisième loi de Kepler ? | T² ÷ a³ est constant | T ÷ a est constant | T³ ÷ a² est constant | T × a est constant
+Quelle particule est émise dans une désintégration alpha ? | Un noyau d'hélium 4 | Un électron | Un photon | Un neutron
+Quel est le premier principe pour un système fermé au repos ? | ΔU = W + Q | ΔU = W − T | ΔU = P × V | ΔU = Q ÷ W
+## SVT (spécialité)
+Quel mécanisme de la méiose échange des segments entre chromosomes homologues ? | Le crossing-over | La réplication | La traduction | La mutation ponctuelle
+Combien de cellules donne une méiose ? | 4 cellules haploïdes | 2 cellules diploïdes | 4 cellules diploïdes | 1 cellule haploïde
+Quelle méthode date une roche avec la décroissance d'isotopes ? | La radiochronologie | La superposition | La paléontologie seule | La sismologie
+Quel principe dit qu'une couche est plus récente que celle qu'elle recouvre ? | La superposition | Le recoupement | L'inclusion | L'actualisme
+Où se déroule la phase photochimique de la photosynthèse ? | Dans les thylakoïdes | Dans le stroma | Dans le noyau | Dans la mitochondrie
+Quelle molécule est la source d'énergie directe de la contraction musculaire ? | L'ATP | Le glycogène | L'ADN | L'insuline
+Quel neurotransmetteur agit à la jonction neuromusculaire ? | L'acétylcholine | La dopamine | La sérotonine | Le cortisol
+Quelle hormone fait baisser la glycémie ? | L'insuline | Le glucagon | L'adrénaline | Le cortisol
+Quelles variations expliquent les cycles glaciaires du Quaternaire ? | Les paramètres orbitaux de la Terre | Les marées | Les séismes | La fusion du noyau
+## SES (spécialité)
+Quelles sont les sources de la croissance ? | L'augmentation des facteurs et la productivité globale | Les impôts seuls | La hausse des prix | La baisse du travail
+Qu'est-ce que l'innovation de « destruction créatrice » ? | L'arrivée du neuf qui remplace l'ancien | Une usine détruite | Une crise bancaire | Un gaspillage
+Quel économiste a popularisé la « destruction créatrice » ? | Joseph Schumpeter | Adam Smith | David Ricardo | Milton Friedman
+Qui a formulé la théorie de l'avantage comparatif ? | David Ricardo | John Maynard Keynes | Karl Marx | Paul Krugman
+Quel chômage vient d'une demande insuffisante ? | Le chômage conjoncturel | Le chômage structurel | Le chômage frictionnel | Le chômage volontaire
+Qu'est-ce que la mobilité sociale intergénérationnelle ? | Le changement de position sociale entre parents et enfants | Le déménagement | Le changement d'emploi dans l'année | Le voyage
+Quel auteur parle de capital culturel ? | Pierre Bourdieu | Raymond Boudon | Émile Durkheim | Karl Marx
+Que mesure le coefficient de Gini ? | Les inégalités de répartition | L'inflation | La croissance | Le chômage
+Qui pilote la politique monétaire de la zone euro ? | La Banque centrale européenne | La Banque de France seule | La Commission européenne | Le Parlement européen
+## HGGSP
+Quel État lance le premier satellite artificiel, Spoutnik, en 1957 ? | L'URSS | Les États-Unis | La Chine | La France
+Qui a écrit « De la guerre » ? | Clausewitz | Sun Tzu | Machiavel | Napoléon
+Quels traités terminent la guerre de Trente Ans en 1648 ? | Les traités de Westphalie | Les traités de Vienne | Le traité d'Utrecht | Le traité de Versailles
+Quel tribunal juge des responsables nazis en 1945-1946 ? | Le tribunal de Nuremberg | La Cour pénale internationale | Le tribunal de La Haye de 1899 | Le tribunal d'Arusha
+Quelle organisation gère la liste du patrimoine mondial ? | L'UNESCO | L'OMC | L'OTAN | Le FMI
+Quel accord de 2015 porte sur le climat ? | L'accord de Paris | Le protocole de Montréal | L'accord de Schengen | Le traité de Tordesillas
+Qui révèle en 2013 la surveillance de masse menée par la NSA ? | Edward Snowden | Julian Assange | Alan Turing | Tim Berners-Lee
+Quelle machine de chiffrement Alan Turing aide-t-il à décrypter ? | Enigma | Colossus | Purple | ENIAC
+## HLP
+Quels thèmes structurent l'année de terminale en HLP ? | La recherche de soi et l'humanité en question | Les pouvoirs de la parole et les représentations du monde | Le travail et la technique | L'art et la nature
+Qui a écrit « Les Confessions » publiées à partir de 1782 ? | Rousseau | Voltaire | Diderot | Chateaubriand
+Qui a écrit « Émile ou De l'éducation » ? | Rousseau | Condorcet | Kant | Montaigne
+Qui a analysé la « banalité du mal » ? | Hannah Arendt | Simone Weil | Simone de Beauvoir | Rosa Luxemburg
+Qui a écrit « À la recherche du temps perdu » ? | Marcel Proust | André Gide | Albert Camus | Louis-Ferdinand Céline
+Quel mouvement explore le rêve et l'inconscient avec André Breton ? | Le surréalisme | Le naturalisme | Le Parnasse | L'existentialisme
+## NSI
+Quelle structure suit la règle « dernier entré, premier sorti » ? | La pile | La file | Le dictionnaire | L'arbre
+Quelle structure suit la règle « premier entré, premier sorti » ? | La file | La pile | Le graphe | Le tableau trié
+Quel mot-clé SQL choisit les lignes selon une condition ? | WHERE | SELECT | FROM | ORDER BY
+Que doit avoir une fonction récursive pour s'arrêter ? | Un cas de base | Une boucle for | Une variable globale | Un import
+Qu'identifie une clé primaire ? | Chaque ligne d'une table de façon unique | La première colonne seulement | Le mot de passe | Le nom de la base
+Quel est le coût du tri fusion ? | O(n log n) | O(n²) | O(log n) | O(1)
+Quel chiffrement utilise une clé publique et une clé privée ? | Asymétrique | Symétrique | De César | Par ou exclusif
+Quel algorithme trouve les plus courts chemins dans un graphe à poids positifs ? | Dijkstra | Tri fusion | Boyer-Moore | Huffman
+En programmation objet, qu'est-ce qu'une méthode ? | Une fonction définie dans une classe | Une variable globale | Un fichier | Un type entier
+## Sciences de l'ingénieur
+Quelle formule exprime le principe fondamental de la dynamique en translation ? | ΣF = m × a | ΣF = C × ω | ΣF = U × I | ΣF = J × α
+Que fait une boucle d'asservissement ? | Elle corrige l'écart entre consigne et mesure | Elle coupe le courant | Elle ignore les capteurs | Elle mesure le prix
+Quel critère décrit l'écart final entre consigne et sortie ? | La précision | La rapidité | La stabilité | Le rendement
+Quelle est l'unité de la contrainte mécanique ? | Le pascal | Le newton | Le joule | Le watt
+Quelle est la relation de Hooke ? | σ = E × ε | σ = E ÷ ε | σ = F × S | σ = ε ÷ E
+Que permet la modulation de largeur d'impulsion (MLI) ? | Une tension moyenne réglable | Une fréquence nulle | Un signal optique | Une masse variable
+## Anglais
+Complète : « Hardly … when it started raining. » | had I left | I had left | I have left | did I left
+Que veut dire « He is said to be rich » ? | On dit qu'il est riche | Il dit qu'il est riche | Il a dit être riche | On lui dit d'être riche
+Complète : « You needn't … so early yesterday. » | have come | come | to come | coming
+Que veut dire « to take something for granted » ? | tenir pour acquis | recevoir une bourse | prendre au sérieux | refuser
+Complète : « It's high time we … » (leave) | left | leave | will leave | have leave
+Que veut dire « nevertheless » ? | néanmoins | jamais moins | en outre | par conséquent
+## Espagnol
+Complète : « Si hubiera sabido, … venido. » | habría | había | haya | habré
+Que veut dire « a pesar de » ? | malgré | au poids de | grâce à | au lieu de
+Complète : « Habla como si lo … todo. » (saber) | supiera | sabe | sepa | sabría
+Que veut dire « por lo tanto » ? | par conséquent | pour autant | pourtant | en même temps
+Que veut dire « volver a hacer » ? | refaire | défaire | revenir de faire | finir de faire
+Quel est le subjonctif présent de « ir » avec « yo » ? | vaya | voy | fuera | iré
+## LLCER anglais
+Qui a écrit « Nineteen Eighty-Four » ? | George Orwell | Aldous Huxley | Ray Bradbury | H. G. Wells
+Qui a écrit « The Great Gatsby » ? | F. Scott Fitzgerald | Ernest Hemingway | John Steinbeck | Mark Twain
+Quel territoire les États-Unis achètent-ils à la France en 1803 ? | La Louisiane | L'Alaska | La Floride | Le Texas
+Quelle est l'idée de la « Manifest Destiny » ? | L'expansion américaine vers l'ouest serait voulue par Dieu | Le retour en Angleterre | L'égalité des langues | L'isolement total
+Quel mouvement lutte contre la ségrégation dans les années 1950-1960 ? | The Civil Rights Movement | The Gold Rush | The Tea Party | The Suffragettes
+Qui a écrit « Mrs Dalloway » ? | Virginia Woolf | Jane Austen | Agatha Christie | Doris Lessing
+## DGEMC
+Que désigne DGEMC ? | Droit et grands enjeux du monde contemporain | Droit général et morale civique | Débats géographiques et monde connecté | Droits de la guerre et de la mer
+Quelle est la hiérarchie des normes en France, du haut vers le bas ? | Constitution, traités, lois, règlements | Lois, Constitution, règlements, traités | Règlements, lois, traités, Constitution | Traités, règlements, lois, Constitution
+Quel tribunal juge un conflit entre un salarié et son employeur ? | Le conseil de prud'hommes | La cour d'assises | Le tribunal administratif | Le Conseil constitutionnel
+Quel juge tranche un litige entre un citoyen et l'administration ? | Le juge administratif | Le juge des enfants | Le juge pénal | Le juge de touche
+Qu'est-ce qu'une QPC ? | Une question sur la conformité d'une loi à la Constitution | Une plainte au commissariat | Un contrat de travail | Un impôt local
+Que veut dire « bioéthique » ? | La réflexion sur les limites des pratiques médicales et du vivant | L'agriculture biologique | Une loi sur les animaux seulement | Un régime alimentaire
+## EPS
+Combien d'épreuves d'EPS compte en général le contrôle en cours de formation au bac ? | 3 | 1 | 5 | 10
+Quel objectif de musculation vise des séries longues à charge légère ? | L'endurance musculaire | La force maximale | La vitesse pure | L'équilibre
+Qu'est-ce que l'intensité d'un effort ? | Le niveau d'exigence demandé au corps | Sa durée | Sa date | Son lieu
+Quelle fréquence cardiaque maximale théorique a une personne de 18 ans, avec 220 − âge ? | 202 | 180 | 220 | 238
+Qu'est-ce qui aide le plus à récupérer ? | Le sommeil | Le café | Les écrans | Un entraînement intense

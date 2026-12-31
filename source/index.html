@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Cap Révisions</title>
+<meta name="claude:search" content="Application de révision en français, pensée pour le téléphone, avec des fiches prêtes pour les matières scolaires du CP à la terminale. On choisit sa classe ou on crée ses propres matières et fiches, on répond à un quiz, on indique la date de son examen et on suit ses progrès. Cartes façon fiches bristol, bleu encre et jaune surligneur.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--fond:#eef2fb;--carte:#fff;--texte:#17204a;--discret:#545d82;--trait:#d3daee;--action:#2b3a9e;--sur:#fff;--surligne:#ffe45c;--bon:#12703f;--rate:#b3261e;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--fond:#0e1230;--carte:#181e45;--texte:#eef0ff;--discret:#aab1d8;--trait:#2e366b;--action:#aab8ff;--sur:#10163d;--surligne:#6b5c00;--bon:#63d99a;--rate:#ff9b91;color-scheme:dark}}
+:root[data-theme=dark]{--fond:#0e1230;--carte:#181e45;--texte:#eef0ff;--discret:#aab1d8;--trait:#2e366b;--action:#aab8ff;--sur:#10163d;--surligne:#6b5c00;--bon:#63d99a;--rate:#ff9b91;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fond);color:var(--texte);font:16px/1.45 system-ui,sans-serif}
+main{max-width:520px;margin:0 auto;padding:16px 16px calc(92px + env(safe-area-inset-bottom));display:grid;gap:14px}
+main>*{min-width:0}
+h1,h2,p{margin:0;overflow-wrap:anywhere}h1{font-size:1.6rem;line-height:1.2}h2{font-size:1.05rem}
+.marque{background:linear-gradient(transparent 58%,var(--surligne) 58%);justify-self:start}
+.carte{background:var(--carte);border:1px solid var(--trait);border-radius:14px;padding:16px;display:grid;gap:10px}
+.aide{color:var(--discret);font-size:.9rem}
+button,input,textarea{font:inherit;color:inherit}
+button{min-height:46px;border-radius:12px;border:1px solid var(--trait);background:var(--carte);padding:8px 14px;cursor:pointer}
+.plein{background:var(--action);border-color:var(--action);color:var(--sur);font-weight:700}
+.lien{border:0;background:none;text-decoration:underline;color:var(--discret);justify-self:start;padding:0}
+input,textarea{width:100%;min-height:46px;border:1px solid var(--discret);border-radius:10px;background:var(--carte);padding:10px 12px}
+label{display:grid;gap:4px;font-size:.9rem;font-weight:600}
+form{display:grid;gap:10px}
+:focus-visible{outline:3px solid var(--action);outline-offset:2px}
+.ligne{display:flex;justify-content:space-between;gap:12px;align-items:center}
+.ligne>*{min-width:0;overflow-wrap:anywhere}
+.fiche{background:repeating-linear-gradient(var(--carte) 0 31px,var(--trait) 31px 32px);border:1px solid var(--trait);border-radius:14px;padding:32px 18px;min-height:192px;font-size:1.25rem;line-height:32px;overflow-wrap:anywhere;white-space:pre-wrap}
+.juste{border:2px solid var(--bon);color:var(--bon);font-weight:700}.faux{border:2px solid var(--rate);color:var(--rate)}
+.jauge{height:10px;border-radius:9px;background:var(--trait);overflow:hidden}.jauge i{display:block;height:100%;background:var(--action)}
+.jours{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;align-items:end;height:150px;text-align:center;font-size:.75rem}
+.jours div{display:grid;gap:4px;align-content:end}.jours i{display:block;background:var(--action);border-radius:5px 5px 0 0;min-height:2px}
+nav{position:fixed;inset:auto 0 0;display:flex;justify-content:center;background:var(--carte);border-top:1px solid var(--trait);padding-bottom:env(safe-area-inset-bottom)}
+nav button{flex:1;max-width:170px;border:0;border-radius:0;min-height:60px;background:none;color:var(--discret)}
+nav button[aria-current=page]{color:var(--texte);font-weight:800;box-shadow:inset 0 3px var(--action)}
+nav[hidden]{display:none}
+.classes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.classes button{padding:8px 4px}
+.erreur{color:var(--rate)}
+</style>
+</head>
+<body>
+<main id="app"><p>Chargement de vos fiches…</p></main>
+<nav id="nav" hidden></nav>
+<script>
+const app=document.getElementById('app'),nav=document.getElementById('nav');
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const iso=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+const jour=(n=0)=>{const d=new Date();d.setDate(d.getDate()+n);return iso(d)};
+const uid=()=>Math.random().toString(36).slice(2,10);
+const melange=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+const ECARTS=[0,1,3,7,14];
+let programme=null,panne=false,compte=null;
+let matieres={},journal={},vue={page:'jour'},quiz=null,store=null,pret=false,alerte='';
+const files={};
+
+/* Enregistrement : une écriture à la fois par document */
+function ecrire(id,data){
+  const copie=data&&JSON.parse(JSON.stringify(data));
+  files[id]=(files[id]||Promise.resolve()).then(()=>store(id,copie)).catch(()=>{alerte="La dernière modification n'a pas été enregistrée. Vérifiez la connexion, puis recommencez.";dessiner()});
+}
+const sauver=m=>ecrire(m.id,m);
+function recevoir(docs){
+  matieres={};journal={};
+  for(const [id,d] of docs){ if(id==='journal')journal=d.jours||{}; else matieres[id]=JSON.parse(JSON.stringify(d)); }
+}
+function local(){
+  const K='cap-revisions';
+  const lire=()=>{try{return JSON.parse(localStorage.getItem(K))||{}}catch(e){return {}}};
+  store=async(id,d)=>{const t=lire();d?t[id]=d:delete t[id];localStorage.setItem(K,JSON.stringify(t))};
+  recevoir(Object.entries(lire()));
+  alerte="Vos fiches sont gardées seulement dans ce navigateur.";
+  pret=true;dessiner();
+}
+/* Programme scolaire : une ligne par classe et par matière, fiches [id, question, bonne réponse, 3 réponses fausses] */
+const chargerProgramme=()=>{panne=false;return fetch('programme.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(p=>{programme=p}).catch(()=>{panne=true}).then(()=>{if(vue.page==='programme'&&!quiz)dessiner()})};
+const cle=p=>'p-'+p.fiches[0][0];
+function ajouterProgramme(p){
+  const id=cle(p);if(matieres[id])return;
+  const m={id,nom:p.matiere,classe:p.classe,examen:'',cartes:p.fiches.map(([i,q,r,...faux])=>({id:i,q,r,faux,boite:0,du:'',debut:''}))};
+  matieres[id]=m;sauver(m);
+}
+
+/* Compte par e-mail : seulement dans la version en ligne, où config.js donne l'adresse de la base */
+const ERREURS={invalid_credentials:'E-mail ou mot de passe incorrect.',email_not_confirmed:"Confirmez d'abord votre adresse avec le lien reçu par e-mail.",user_already_exists:'Un compte existe déjà avec cette adresse.',email_exists:'Un compte existe déjà avec cette adresse.',weak_password:'Ce mot de passe est trop facile à deviner.',same_password:"Choisissez un mot de passe différent de l'ancien.",over_email_send_rate_limit:"Trop d'essais. Attendez quelques minutes.",over_request_rate_limit:"Trop d'essais. Attendez quelques minutes."};
+const MODES={connexion:['Connexion','Se connecter'],inscription:['Créer un compte','Créer mon compte'],oubli:['Mot de passe oublié','Recevoir un lien'],nouveau:['Nouveau mot de passe','Enregistrer']};
+let client=null,mode='connexion',recuperation=false;
+function ecranConnexion(info='',erreur='',email=''){
+  const [titre,bouton]=MODES[mode],neuf=mode==='inscription'||mode==='nouveau';
+  nav.hidden=true;
+  app.innerHTML=`<h1><span class="marque">Cap Révisions</span></h1><form class="carte" data-f="compte"><h2>${titre}</h2>
+  ${mode==='nouveau'?'':`<label>E-mail<input type="email" id="email" autocomplete="email" required value="${esc(email)}"></label>`}
+  ${mode==='oubli'?'':`<label>Mot de passe${neuf?' (8 caractères minimum)':''}<input type="password" id="passe" autocomplete="${neuf?'new':'current'}-password" ${neuf?'minlength="8"':''} required></label>`}
+  ${erreur?`<p role="alert" class="erreur">${esc(erreur)}</p>`:''}${info?`<p role="status">${esc(info)}</p>`:''}<button class="plein">${bouton}</button></form>
+  ${mode==='connexion'?'<p class="aide">Vous avez un compte Cap Budget ? Il marche aussi ici.</p><button data-a="mode" data-m="inscription">Créer un compte</button><button class="lien" data-a="mode" data-m="oubli">Mot de passe oublié ?</button>':mode==='nouveau'?'':'<button class="lien" data-a="mode" data-m="connexion">Retour à la connexion</button>'}`;
+}
+async function envoyerCompte(){
+  const val=i=>document.getElementById(i)?.value??'',email=val('email').trim(),password=val('passe'),retour=location.origin+location.pathname;
+  app.querySelector('.plein').disabled=true;
+  let info='',erreur=null;
+  try{
+    if(mode==='connexion')({error:erreur}=await client.auth.signInWithPassword({email,password}));
+    else if(mode==='inscription'){
+      const {data,error}=await client.auth.signUp({email,password,options:{emailRedirectTo:retour}});
+      erreur=error;if(!error&&!data.session)info='Regardez vos e-mails et ouvrez le lien pour confirmer votre adresse.';
+    }else if(mode==='oubli'){
+      ({error:erreur}=await client.auth.resetPasswordForEmail(email,{redirectTo:retour}));
+      if(!erreur)info="Si un compte existe avec cette adresse, un lien vient d'être envoyé.";
+    }else{
+      ({error:erreur}=await client.auth.updateUser({password}));
+      if(!erreur){recuperation=false;compte=null;mode='connexion';return ouvrirCompte((await client.auth.getSession()).data.session)}
+    }
+  }catch(e){erreur=e}
+  if(erreur)ecranConnexion('',ERREURS[erreur.code]||'La demande a échoué. Vérifiez votre connexion et recommencez.',email);
+  else if(info)ecranConnexion(info,'',email);
+}
+async function ouvrirCompte(session){
+  if(recuperation){mode='nouveau';return ecranConnexion()}
+  if(!session){compte=null;pret=false;quiz=null;matieres={};journal={};vue={page:'jour'};mode='connexion';return ecranConnexion()}
+  if(compte&&compte.id===session.user.id)return;
+  compte={id:session.user.id,email:session.user.email};
+  const moi=compte.id,table=()=>client.from('revisions_documents');
+  store=async(k,d)=>{const {error}=d?await table().upsert({user_id:moi,doc_id:k,data:d}):await table().delete().eq('user_id',moi).eq('doc_id',k);if(error)throw error};
+  nav.hidden=true;app.innerHTML='<p>Chargement de vos fiches…</p>';
+  const {data,error}=await table().select('doc_id,data');
+  if(!compte||compte.id!==moi)return;
+  if(error){compte=null;app.innerHTML='<p>Impossible de lire vos fiches. Vérifiez la connexion, puis rechargez la page.</p>';return}
+  recevoir(data.map(d=>[d.doc_id,d.data]));alerte='';pret=true;dessiner();
+}
+function avecCompte(c){
+  client=window.supabase.createClient(c.url,c.cle);
+  /* setTimeout : Supabase bloque si on le rappelle pendant cet événement */
+  client.auth.onAuthStateChange((e,session)=>{if(e==='PASSWORD_RECOVERY')recuperation=true;setTimeout(()=>ouvrirCompte(session))});
+}
+async function demarrer(){
+  chargerProgramme();
+  if(window.CAP_CONFIG)return avecCompte(window.CAP_CONFIG);
+  let db=null,id=null;
+  try{db=await window.claude.use('db');const u=await window.claude.use('user');id=u&&await u.id()}catch(e){}
+  if(!db||!id)return local();
+  const col=db.collection('data/users/'+id);
+  store=(k,d)=>d?col.doc(k).set(d):col.doc(k).delete();
+  const lent=setTimeout(()=>{if(!pret)app.innerHTML="<p>Vos fiches ne sont pas encore accessibles. Vérifiez la connexion.</p>"},10000);
+  col.onSnapshot(s=>{
+    if(!pret&&s.metadata.fromCache&&s.empty)return;
+    clearTimeout(lent);
+    recevoir(s.docs.map(d=>[d.id,d.data()]));
+    const premier=!pret;pret=true;
+    const saisie=document.activeElement&&/INPUT|TEXTAREA/.test(document.activeElement.tagName);
+    if(premier||(!quiz&&!saisie))dessiner();
+  },()=>{clearTimeout(lent);app.innerHTML="<p>Impossible de lire vos fiches. Rechargez la page.</p>"});
+}
+
+/* Planning */
+const joursAvant=d=>Math.round((new Date(d+'T12:00')-new Date(jour()+'T12:00'))/864e5);
+function aRevoir(m){
+  const t=jour(),vues=m.cartes.filter(c=>c.debut&&c.du<=t),neuves=m.cartes.filter(c=>!c.debut);
+  const debutees=m.cartes.filter(c=>c.debut===t).length;
+  let quota=m.classe?3:10;
+  if(m.examen&&joursAvant(m.examen)>=0) quota=Math.ceil((neuves.length+debutees)/Math.max(1,joursAvant(m.examen)));
+  return vues.concat(neuves.slice(0,Math.max(0,quota-debutees)));
+}
+const maitrise=m=>m.cartes.length?Math.round(m.cartes.filter(c=>c.boite>=3).length/m.cartes.length*100):0;
+
+/* Quiz */
+function lancer(liste,libre){
+  if(!liste.length)return;
+  quiz={file:melange(liste),i:0,ok:0,libre};preparer();dessiner();
+}
+function preparer(){
+  const q=quiz.file[quiz.i];if(!q)return;
+  const m=matieres[q.m],c=m&&m.cartes.find(x=>x.id===q.c);
+  if(!c){quiz.i++;return preparer()}
+  const autres=c.faux?.length===3?c.faux:melange([...new Set(m.cartes.map(x=>x.r).filter(r=>r!==c.r))]).slice(0,3);
+  quiz.choix=autres.length===3?melange([c.r,...autres]):null;
+  quiz.repondu=null;quiz.voir=false;
+}
+function noter(bon){
+  const q=quiz.file[quiz.i],m=matieres[q.m],c=m.cartes.find(x=>x.id===q.c),t=jour();
+  if(!quiz.libre){
+    c.debut=c.debut||t;
+    c.boite=bon?Math.min(4,(c.boite||0)+1):0;
+    let du=jour(bon?ECARTS[c.boite]:1);
+    if(m.examen&&m.examen>t&&du>=m.examen){const veille=new Date(m.examen+'T12:00');veille.setDate(veille.getDate()-1);du=iso(veille)>t?iso(veille):m.examen}
+    c.du=du;sauver(m);
+  }
+  const j=journal[t]||{n:0,ok:0};journal[t]={n:j.n+1,ok:j.ok+(bon?1:0)};
+  ecrire('journal',{jours:journal});
+  if(bon)quiz.ok++;
+}
+const suivante=()=>{quiz.i++;preparer();dessiner()};
+
+/* Écrans */
+const CLASSES=['CP','CE1','CE2','CM1','CM2','6e','5e','4e','3e','Seconde','Première','Terminale'];
+const rang=m=>m.classe?CLASSES.indexOf(m.classe):99;
+const ordre=(a,b)=>rang(a)-rang(b)||a.nom.localeCompare(b.nom,'fr');
+const titre=m=>m.classe?m.nom+', '+m.classe:m.nom;
+const cartesDe=(m,l)=>l.map(c=>({m:m.id,c:c.id}));
+function ecranQuiz(){
+  const q=quiz.file[quiz.i];
+  if(!q)return `<h1><span class="marque">Séance terminée</span></h1><div class="carte"><p><strong>${quiz.ok} bonne${quiz.ok>1?'s':''} réponse${quiz.ok>1?'s':''} sur ${quiz.file.length}</strong></p><p class="aide">${quiz.libre?"Entraînement libre : le planning n'a pas changé.":'Les fiches ratées reviendront demain.'}</p></div><button class="plein" data-a="fin">Revenir à l'accueil</button>`;
+  const m=matieres[q.m],c=m.cartes.find(x=>x.id===q.c);
+  let bas='';
+  if(quiz.choix){
+    bas=quiz.choix.map((r,i)=>`<button data-a="choix" data-i="${i}" ${quiz.repondu!==null?'disabled':''} class="${quiz.repondu===null?'':r===c.r?'juste':i===quiz.repondu?'faux':''}">${esc(r)}${quiz.repondu!==null&&r===c.r?' ✓':quiz.repondu===i?' ✗':''}</button>`).join('');
+    if(quiz.repondu!==null)bas+=`<p role="status">${quiz.choix[quiz.repondu]===c.r?'Bonne réponse.':'Raté. La bonne réponse est cochée.'}</p><button class="plein" data-a="suite">Continuer</button>`;
+  }else if(!quiz.voir)bas=`<button class="plein" data-a="voir">Voir la réponse</button>`;
+  else bas=`<div class="carte"><p class="aide">Réponse</p><p>${esc(c.r)}</p></div><button class="faux" data-a="note" data-v="0">Je ne savais pas</button><button class="juste" data-a="note" data-v="1">Je savais</button>`;
+  return `<div class="ligne"><p class="aide">${esc(titre(m))}, fiche ${quiz.i+1} sur ${quiz.file.length}</p><button class="lien" data-a="fin">Arrêter</button></div><div class="fiche">${esc(c.q)}</div>${bas}`;
+}
+function ecranJour(){
+  const ms=Object.values(matieres).sort(ordre);
+  if(!ms.length)return `<h1><span class="marque">Cap Révisions</span></h1><div class="carte"><h2>Choisissez votre classe</h2><p class="aide">Des fiches sont prêtes dans les matières du CP à la terminale. Vous pouvez aussi créer les vôtres.</p><button class="plein" data-a="page" data-p="programme">Voir les classes</button><button data-a="page" data-p="matieres">Créer ma propre matière</button><button data-a="exemple">Essayer avec un exemple (rugby à XV)</button></div>`;
+  const total=ms.reduce((s,m)=>s+aRevoir(m).length,0),fait=(journal[jour()]||{}).n||0;
+  return `<h1><span class="marque">Aujourd'hui</span></h1><div class="carte"><h2>${total?total+' fiche'+(total>1?'s':'')+' à revoir':'Tout est à jour'}</h2><p class="aide">${fait} réponse${fait>1?'s':''} donnée${fait>1?'s':''} aujourd'hui</p>${total?'<button class="plein" data-a="tout">Commencer le quiz</button>':''}</div>`+ms.map(m=>{
+    const n=aRevoir(m).length,d=m.examen?joursAvant(m.examen):null;
+    return `<div class="carte"><div class="ligne"><h2>${esc(titre(m))}</h2><span>${n} à revoir</span></div>${d!==null&&d>=0?`<p class="aide">Examen ${d===0?"aujourd'hui":'dans '+d+' jour'+(d>1?'s':'')}</p>`:''}${n?`<button data-a="une" data-id="${esc(m.id)}">Réviser cette matière</button>`:''}</div>`}).join('');
+}
+function ecranMatieres(){
+  return `<h1><span class="marque">Matières</span></h1><button class="plein" data-a="page" data-p="programme">Ajouter des matières du CP à la terminale</button>`+Object.values(matieres).sort(ordre).map(m=>`<button class="carte ligne" data-a="ouvrir" data-id="${esc(m.id)}" style="display:flex;text-align:left"><strong>${esc(titre(m))}</strong><span class="aide">${m.cartes.length} fiche${m.cartes.length>1?'s':''}</span></button>`).join('')+`<form class="carte" data-f="matiere"><label>Nouvelle matière<input id="nom" required maxlength="60" placeholder="Ex. : Histoire, Code de la route"></label><button class="plein">Créer la matière</button></form>`;
+}
+function ecranProgramme(){
+  const haut=`<button class="lien" data-a="page" data-p="matieres">← Toutes les matières</button><h1><span class="marque">Du CP à la terminale</span></h1>`;
+  if(!programme)return haut+(panne?'<p>Les fiches du programme ne se chargent pas.</p><button data-a="relire">Réessayer</button>':'<p>Chargement des fiches…</p>');
+  const l=programme.filter(p=>p.classe===vue.classe),reste=l.filter(p=>!matieres[cle(p)]);
+  return haut+`<div class="classes">${CLASSES.map(c=>`<button data-a="classe" data-c="${c}" aria-pressed="${vue.classe===c}" class="${vue.classe===c?'plein':''}">${c}</button>`).join('')}</div>`
+  +(l.length?`<h2>${l.length} matières en ${esc(vue.classe)}</h2>${reste.length?'<button class="plein" data-a="toutAjouter">Ajouter toutes ces matières</button>':''}`+l.map(p=>{const la=matieres[cle(p)];return `<div class="carte ligne" style="display:flex"><div><strong>${esc(p.matiere)}</strong><p class="aide">${p.fiches.length} fiches</p></div><button data-a="${la?'ouvrir':'ajouterProg'}" data-id="${cle(p)}" aria-label="${la?'Ouvrir':'Ajouter'} ${esc(p.matiere)}">${la?'Ouvrir':'Ajouter'}</button></div>`}).join(''):'<p class="aide">Touchez une classe pour voir ses matières.</p>');
+}
+function ecranMatiere(){
+  const m=matieres[vue.id];if(!m){vue={page:'matieres'};return ecranMatieres()}
+  const e=m.cartes.find(c=>c.id===vue.edit);
+  return `<button class="lien" data-a="page" data-p="matieres">← Toutes les matières</button><h1><span class="marque">${esc(titre(m))}</span></h1>
+  <div class="carte"><label>Date de l'examen (facultative)<input type="date" id="examen" value="${esc(m.examen||'')}" min="${jour()}"></label><p class="aide">Les nouvelles fiches sont réparties jusqu'à cette date. Sans date, ${m.classe?3:10} nouvelles par jour.</p>${m.cartes.length?'<button data-a="libre">S\'entraîner sur toutes les fiches</button>':''}</div>
+  <form class="carte" data-f="fiche"><h2>${e?'Modifier la fiche':'Ajouter une fiche'}</h2><label>Question<textarea id="q" required maxlength="400">${e?esc(e.q):''}</textarea></label><label>Réponse<textarea id="r" required maxlength="400">${e?esc(e.r):''}</textarea></label><button class="plein">${e?'Enregistrer la fiche':'Ajouter la fiche'}</button>${e?'<button type="button" data-a="annuler">Annuler</button>':''}<p class="aide">Avec 4 réponses différentes, le quiz propose des choix.</p></form>`
+  +m.cartes.map(c=>`<div class="carte"><strong>${esc(c.q)}</strong><p>${esc(c.r)}</p><div class="ligne"><button class="lien" data-a="modifier" data-id="${esc(c.id)}">Modifier</button><button class="lien" data-a="retirer" data-id="${esc(c.id)}">${vue.suppr===c.id?'Confirmer la suppression':'Supprimer'}</button></div></div>`).join('')
+  +`<button class="lien" data-a="effacer">${vue.suppr==='tout'?'Confirmer : effacer la matière et ses fiches':'Supprimer cette matière'}</button>`;
+}
+function ecranProgres(){
+  const sem=[-6,-5,-4,-3,-2,-1,0].map(n=>({d:new Date(jour(n)+'T12:00'),...(journal[jour(n)]||{n:0,ok:0})}));
+  const max=Math.max(1,...sem.map(s=>s.n)),n=sem.reduce((a,s)=>a+s.n,0),ok=sem.reduce((a,s)=>a+s.ok,0);
+  return `<h1><span class="marque">Progrès</span></h1><div class="carte"><h2>Réponses des 7 derniers jours</h2><div class="jours">${sem.map(s=>`<div><span>${s.n}</span><i style="height:${Math.round(s.n/max*90)}px"></i><span>${s.d.toLocaleDateString('fr-FR',{weekday:'short'})}</span></div>`).join('')}</div><p class="aide">${n?Math.round(ok/n*100)+' % de bonnes réponses':'Aucune réponse cette semaine.'}</p></div>`
+  +Object.values(matieres).sort(ordre).map(m=>`<div class="carte"><div class="ligne"><h2>${esc(titre(m))}</h2><span>${maitrise(m)} % acquis</span></div><div class="jauge"><i style="width:${maitrise(m)}%"></i></div></div>`).join('')+`<p class="aide">Une fiche est acquise après 3 réussites d'affilée au quiz du jour.</p>`+(compte?`<div class="carte"><p class="aide">Connecté avec ${esc(compte.email)}</p><button data-a="sortir">Se déconnecter</button></div>`:'');
+}
+function dessiner(){
+  if(!pret)return;
+  app.innerHTML=(alerte?`<p class="aide" role="status">${esc(alerte)}</p>`:'')+(quiz?ecranQuiz():{jour:ecranJour,matieres:ecranMatieres,matiere:ecranMatiere,programme:ecranProgramme,progres:ecranProgres}[vue.page]());
+  nav.hidden=!!quiz;
+  nav.innerHTML=[['jour',"Aujourd'hui"],['matieres','Matières'],['progres','Progrès']].map(([p,t])=>`<button data-a="page" data-p="${p}" ${vue.page===p||(p==='matieres'&&/^(matiere|programme)$/.test(vue.page))?'aria-current="page"':''}>${t}</button>`).join('');
+}
+function exemple(){
+  const paires=[["Combien de points vaut un essai ?","5 points"],["Combien de points vaut une transformation ?","2 points"],["Combien de points vaut une pénalité réussie ?","3 points"],["Combien de joueurs par équipe sur le terrain ?","15 joueurs"],["Dans quel sens peut-on passer le ballon à la main ?","Vers l'arrière ou à plat"],["Combien de temps dure une mi-temps chez les adultes ?","40 minutes"]];
+  const m={id:'m-'+uid(),nom:'Exemple : rugby à XV',examen:'',cartes:paires.map(([q,r])=>({id:uid(),q,r,boite:0,du:'',debut:''}))};
+  matieres[m.id]=m;sauver(m);
+}
+document.addEventListener('click',e=>{
+  const b=e.target.closest('[data-a]');if(!b)return;
+  const a=b.dataset.a,m=matieres[vue.id];
+  if(a==='mode'){mode=b.dataset.m;return ecranConnexion('','',document.getElementById('email')?.value)}
+  if(a==='sortir')return void Promise.allSettled(Object.values(files)).then(()=>client.auth.signOut({scope:'local'}));
+  if(a==='relire'){chargerProgramme()}
+  else if(a==='classe')vue={page:'programme',classe:b.dataset.c};
+  else if(a==='ajouterProg')ajouterProgramme(programme.find(p=>cle(p)===b.dataset.id));
+  else if(a==='toutAjouter')programme.filter(p=>p.classe===vue.classe).forEach(ajouterProgramme);
+  else if(a==='page')vue={page:b.dataset.p};
+  else if(a==='exemple')exemple();
+  else if(a==='ouvrir')vue={page:'matiere',id:b.dataset.id};
+  else if(a==='tout')return lancer(Object.values(matieres).flatMap(x=>cartesDe(x,aRevoir(x))));
+  else if(a==='une'){const x=matieres[b.dataset.id];return lancer(cartesDe(x,aRevoir(x)))}
+  else if(a==='libre')return lancer(cartesDe(m,m.cartes),true);
+  else if(a==='fin'){quiz=null;vue={page:'jour'}}
+  else if(a==='voir')quiz.voir=true;
+  else if(a==='choix'){if(quiz.repondu!==null)return;const q=quiz.file[quiz.i];quiz.repondu=+b.dataset.i;noter(quiz.choix[quiz.repondu]===matieres[q.m].cartes.find(c=>c.id===q.c).r)}
+  else if(a==='suite')return suivante();
+  else if(a==='note'){noter(b.dataset.v==='1');return suivante()}
+  else if(a==='modifier'){vue.edit=b.dataset.id;dessiner();document.getElementById('q').focus();return}
+  else if(a==='annuler')delete vue.edit;
+  else if(a==='retirer'){if(vue.suppr!==b.dataset.id)vue.suppr=b.dataset.id;else{m.cartes=m.cartes.filter(c=>c.id!==b.dataset.id);delete vue.suppr;delete vue.edit;sauver(m)}}
+  else if(a==='effacer'){if(vue.suppr!=='tout')vue.suppr='tout';else{delete matieres[m.id];ecrire(m.id,null);vue={page:'matieres'}}}
+  dessiner();
+  if(/^(page|ouvrir|fin)$/.test(a))scrollTo(0,0);
+});
+document.addEventListener('submit',e=>{
+  e.preventDefault();
+  if(e.target.dataset.f==='compte')return void envoyerCompte();
+  const v=i=>document.getElementById(i).value.trim();
+  if(e.target.dataset.f==='matiere'){
+    if(!v('nom'))return;
+    const m={id:'m-'+uid(),nom:v('nom'),examen:'',cartes:[]};matieres[m.id]=m;sauver(m);vue={page:'matiere',id:m.id};
+  }else{
+    const m=matieres[vue.id],q=v('q'),r=v('r');if(!m||!q||!r)return;
+    const c=m.cartes.find(x=>x.id===vue.edit);
+    if(c){if(c.r!==r||c.q!==q)delete c.faux;c.q=q;c.r=r;delete vue.edit}
+    else{
+      if(m.cartes.length>=300){alerte='Une matière contient au plus 300 fiches. Créez-en une autre.';return dessiner()}
+      m.cartes.push({id:uid(),q,r,boite:0,du:'',debut:''});
+    }
+    sauver(m);
+  }
+  dessiner();
+});
+document.addEventListener('change',e=>{
+  if(e.target.id==='examen'){const m=matieres[vue.id];m.examen=e.target.value;sauver(m)}
+});
+window.claude?.hot?.snapshot(()=>({vue,champs:['nom','q','r'].map(i=>[i,document.getElementById(i)?.value])}));
+function reprendre(d){
+  if(d&&d.vue)vue=d.vue;
+  demarrer().then(()=>{for(const [i,val] of d?.champs||[]){const el=document.getElementById(i);if(el&&val)el.value=val}});
+}
+window.claude?.hot?.ready?window.claude.hot.ready(reprendre):reprendre(window.claude?.hot?.data??{});
+</script>
+</body>
+</html>
